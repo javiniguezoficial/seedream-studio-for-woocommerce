@@ -1,0 +1,38 @@
+# Clean site used to test installing the distributable ZIP (no source bind-mount).
+# Usage: docker compose -f tests/docker/docker-compose.zip-test.yml up -d
+services:
+  zdb:
+    image: mariadb:10.11
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: wordpress
+      MARIADB_ROOT_PASSWORD: root
+  zwp:
+    image: wordpress:php8.1-apache
+    depends_on: [zdb]
+    ports:
+      - "8090:80"
+    environment:
+      WORDPRESS_DB_HOST: zdb
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - zwp:/var/www/html
+      - ../../dist:/dist:ro
+  zcli:
+    image: wordpress:cli-php8.1
+    depends_on: [zwp]
+    user: "33:33"
+    environment:
+      WORDPRESS_DB_HOST: zdb
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - zwp:/var/www/html
+      - ../../dist:/dist:ro
+    entrypoint: ["sleep", "infinity"]
+volumes:
+  zwp:

@@ -1,0 +1,2410 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Seedream Studio for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Javier Iñiguez\n"
+"Language-Team: Español\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T10:43:29+00:00\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: seedream-studio-for-woocommerce\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: seedream-studio-for-woocommerce.php
+#: includes/class-plugin.php:208
+#: includes/class-privacy.php:33
+msgid "Seedream Studio for WooCommerce"
+msgstr "Seedream Studio for WooCommerce"
+
+#. Description of the plugin
+#: seedream-studio-for-woocommerce.php
+msgid "Generate product photos, lifestyle scenes, transparent PNGs, layer decompositions and ad creatives for your WooCommerce products with the official BytePlus ModelArk Seedream 5.5 API (bring your own API key). Unofficial, not affiliated with BytePlus."
+msgstr "Genera fotos de producto, escenas lifestyle, PNG transparentes, separaciones en capas y creatividades publicitarias para tus productos de WooCommerce con la API oficial de BytePlus ModelArk Seedream 5.5 (usa tu propia clave API). No oficial, sin afiliación con BytePlus."
+
+#. Author of the plugin
+#: seedream-studio-for-woocommerce.php
+msgid "Javier Iñiguez"
+msgstr "Javier Iñiguez"
+
+#: admin/views/batch.php:11
+#: includes/class-admin.php:86
+#: includes/class-admin.php:279
+msgid "Batch Processing"
+msgstr "Procesamiento por lotes"
+
+#: admin/views/batch.php:11
+msgid "Generate images for several products with a persistent background queue"
+msgstr "Genera imágenes para varios productos con una cola persistente en segundo plano"
+
+#: admin/views/batch.php:14
+#: admin/views/history.php:14
+#: admin/assets/js/history.js:210
+#: admin/assets/js/studio.js:160
+msgid "Loading…"
+msgstr "Cargando…"
+
+#: admin/views/batch.php:16
+#: admin/views/history.php:16
+#: admin/views/studio.php:16
+msgid "Seedream Studio needs JavaScript enabled."
+msgstr "Seedream Studio necesita JavaScript activado."
+
+#: admin/views/history.php:11
+#: includes/class-admin.php:87
+#: includes/class-admin.php:280
+msgid "History"
+msgstr "Historial"
+
+#: admin/views/history.php:11
+msgid "Results, review status, usage and estimated costs"
+msgstr "Resultados, estado de revisión, uso y costes estimados"
+
+#: admin/views/settings.php:32
+#: includes/class-admin.php:88
+#: includes/class-admin.php:201
+#: includes/class-admin.php:281
+msgid "Settings"
+msgstr "Configuración"
+
+#: admin/views/settings.php:32
+msgid "Connect your BytePlus ModelArk account and set defaults and limits"
+msgstr "Conecta tu cuenta de BytePlus ModelArk y define valores predeterminados y límites"
+
+#: admin/views/settings.php:36
+msgid "Plugin settings, API key and history were deleted. Images in the media library were kept."
+msgstr "Se han eliminado la configuración del plugin, la clave API y el historial. Las imágenes de la biblioteca multimedia se han conservado."
+
+#: admin/views/settings.php:38
+msgid "Tick the confirmation box to delete the plugin data."
+msgstr "Marca la casilla de confirmación para eliminar los datos del plugin."
+
+#: admin/views/settings.php:43
+msgid "Data and costs"
+msgstr "Datos y costes"
+
+#: admin/views/settings.php:44
+msgid "Product images and prompts you use are sent to BytePlus (ModelArk) for processing, and every generated image may be billed to your BytePlus account. This plugin is free, unofficial and not affiliated with BytePlus; it has no licences, subscriptions or telemetry."
+msgstr "Las imágenes de producto y los prompts que uses se envían a BytePlus (ModelArk) para su procesamiento, y cada imagen generada puede facturarse en tu cuenta de BytePlus. Este plugin es gratuito, no oficial y no está afiliado a BytePlus; no tiene licencias, suscripciones ni telemetría."
+
+#: admin/views/settings.php:52
+msgid "BytePlus ModelArk connection"
+msgstr "Conexión con BytePlus ModelArk"
+
+#: admin/views/settings.php:57
+msgid "Configured in wp-config.php"
+msgstr "Configurada en wp-config.php"
+
+#: admin/views/settings.php:59
+#: includes/class-admin.php:318
+msgid "API key configured"
+msgstr "Clave API configurada"
+
+#: admin/views/settings.php:61
+msgid "API key not configured"
+msgstr "Clave API no configurada"
+
+#: admin/views/settings.php:69
+msgid "API Key"
+msgstr "Clave API"
+
+#: admin/views/settings.php:72
+msgid "The key is defined with the SEEDREAM_STUDIO_API_KEY constant, which has priority over the database. Edit wp-config.php to change it."
+msgstr "La clave está definida con la constante SEEDREAM_STUDIO_API_KEY, que tiene prioridad sobre la base de datos. Edita wp-config.php para cambiarla."
+
+#: admin/views/settings.php:74
+msgid "Paste your ModelArk API key"
+msgstr "Pega tu clave API de ModelArk"
+
+#: admin/views/settings.php:78
+msgid "A key is stored. Leave the field empty to keep it, or paste a new key to replace it."
+msgstr "Hay una clave guardada. Deja el campo vacío para conservarla o pega una nueva clave para sustituirla."
+
+#: admin/views/settings.php:79
+msgid "Create an API key in the BytePlus console (ModelArk → API Key Management). It is stored encrypted on your server and never sent to the browser."
+msgstr "Crea una clave API en la consola de BytePlus (ModelArk → API Key Management). Se guarda cifrada en tu servidor y nunca se envía al navegador."
+
+#: admin/views/settings.php:83
+msgid "Remove the stored API key"
+msgstr "Eliminar la clave API guardada"
+
+#: admin/views/settings.php:86
+msgid "The stored key cannot be decrypted (the site security keys probably changed). Paste the key again."
+msgstr "No se puede descifrar la clave guardada (probablemente han cambiado las claves de seguridad del sitio). Vuelve a pegar la clave."
+
+#: admin/views/settings.php:89
+msgid "No encryption library (sodium or OpenSSL) is available: the key would be stored only obfuscated. Prefer the wp-config.php constant."
+msgstr "No hay ninguna biblioteca de cifrado (sodium u OpenSSL) disponible: la clave solo se guardaría ofuscada. Es preferible usar la constante en wp-config.php."
+
+#: admin/views/settings.php:95
+msgid "Seedream model"
+msgstr "Modelo de Seedream"
+
+#: admin/views/settings.php:100
+msgid "Custom inference Endpoint ID (Seedream 5.5)"
+msgstr "ID de endpoint de inferencia personalizado (Seedream 5.5)"
+
+#: admin/views/settings.php:102
+msgid "Seedream 5.5 (dola-seedream-5-5-261028) is recommended and selected by default."
+msgstr "Se recomienda Seedream 5.5 (dola-seedream-5-5-261028), que está seleccionado de forma predeterminada."
+
+#: admin/views/settings.php:103
+msgid "Endpoint ID, only if your account requires it"
+msgstr "ID de endpoint, solo si tu cuenta lo requiere"
+
+#: admin/views/settings.php:108
+msgid "Endpoint and region"
+msgstr "Endpoint y región"
+
+#: admin/views/settings.php:110
+msgid "This is the only data-plane base URL documented by BytePlus (ap-southeast), so it is fixed and cannot be changed. Requests always use HTTPS with certificate verification."
+msgstr "Esta es la única URL base del plano de datos documentada por BytePlus (ap-southeast), por lo que es fija y no se puede cambiar. Las solicitudes siempre usan HTTPS con verificación de certificado."
+
+#: admin/views/settings.php:115
+msgid "Test connection"
+msgstr "Probar conexión"
+
+#: admin/views/settings.php:117
+msgid "Uses the ModelArk model list endpoint: it does not generate images and does not consume credits."
+msgstr "Usa el endpoint de la lista de modelos de ModelArk: no genera imágenes ni consume créditos."
+
+#: admin/views/settings.php:121
+msgid "Last check:"
+msgstr "Última comprobación:"
+
+#: admin/views/settings.php:130
+msgid "Open the BytePlus console"
+msgstr "Abrir la consola de BytePlus"
+
+#: admin/views/settings.php:131
+msgid "Seedream 5.5 documentation"
+msgstr "Documentación de Seedream 5.5"
+
+#: admin/views/settings.php:132
+msgid "Image generation API reference"
+msgstr "Referencia de la API de generación de imágenes"
+
+#: admin/views/settings.php:137
+msgid "Generation defaults"
+msgstr "Valores predeterminados de generación"
+
+#: admin/views/settings.php:140
+msgid "Default resolution"
+msgstr "Resolución predeterminada"
+
+#: admin/views/settings.php:148
+msgid "Default output format"
+msgstr "Formato de salida predeterminado"
+
+#: admin/views/settings.php:155
+msgid "Images per generation"
+msgstr "Imágenes por generación"
+
+#: admin/views/settings.php:157
+msgid "Seedream 5.5 returns one image per request, so each extra image is an extra billed request."
+msgstr "Seedream 5.5 devuelve una imagen por solicitud, así que cada imagen adicional es una solicitud facturada adicional."
+
+#: admin/views/settings.php:160
+msgid "Add the BytePlus “AI generated” watermark (API default: enabled)"
+msgstr "Añadir la marca de agua «AI generated» de BytePlus (valor predeterminado de la API: activada)"
+
+#: admin/views/settings.php:161
+msgid "Send an anonymous hashed user identifier (safety_identifier), as recommended by BytePlus to detect abuse"
+msgstr "Enviar un identificador de usuario anónimo con hash (safety_identifier), como recomienda BytePlus para detectar abusos"
+
+#: admin/views/settings.php:165
+msgid "Costs and limits"
+msgstr "Costes y límites"
+
+#: admin/views/settings.php:168
+msgid "Estimated cost per image"
+msgstr "Coste estimado por imagen"
+
+#: admin/views/settings.php:170
+msgid "Enter the price from your BytePlus pricing page. Used only for local estimates; the plugin cannot read real billing."
+msgstr "Introduce el precio que figura en tu página de precios de BytePlus. Solo se usa para estimaciones locales; el plugin no puede leer la facturación real."
+
+#: admin/views/settings.php:173
+msgid "Currency (ISO code)"
+msgstr "Moneda (código ISO)"
+
+#: admin/views/settings.php:177
+msgid "Daily image limit"
+msgstr "Límite diario de imágenes"
+
+#: admin/views/settings.php:179
+msgid "Maximum images requested per day from this site (0 = no limit). Layers count as images."
+msgstr "Máximo de imágenes solicitadas al día desde este sitio (0 = sin límite). Las capas cuentan como imágenes."
+
+#: admin/views/settings.php:182
+msgid "Max products per batch"
+msgstr "Máximo de productos por lote"
+
+#: admin/views/settings.php:186
+msgid "Max images per product in batches"
+msgstr "Máximo de imágenes por producto en lotes"
+
+#: admin/views/settings.php:190
+msgid "Request timeout (seconds)"
+msgstr "Tiempo de espera de la solicitud (segundos)"
+
+#: admin/views/settings.php:194
+msgid "Default images per layer decomposition"
+msgstr "Imágenes predeterminadas por separación en capas"
+
+#: admin/views/settings.php:196
+msgid "Base image + layers. Conservative default: 5."
+msgstr "Imagen base + capas. Valor predeterminado conservador: 5."
+
+#: admin/views/settings.php:199
+msgid "Maximum images per layer decomposition"
+msgstr "Máximo de imágenes por separación en capas"
+
+#: admin/views/settings.php:201
+msgid "The API accepts up to 100 (1 base + 99 layers)."
+msgstr "La API acepta hasta 100 (1 base + 99 capas)."
+
+#: admin/views/settings.php:207
+msgid "Product images and storage"
+msgstr "Imágenes de producto y almacenamiento"
+
+#: admin/views/settings.php:208
+msgid "Allow batches to replace the main product image automatically (off by default; originals are kept and can be restored)"
+msgstr "Permitir que los lotes sustituyan automáticamente la imagen principal del producto (desactivado por defecto; los originales se conservan y se pueden restaurar)"
+
+#: admin/views/settings.php:211
+msgid "Keep history for (days)"
+msgstr "Conservar el historial durante (días)"
+
+#: admin/views/settings.php:213
+msgid "0 = forever. Only history rows are purged; images stay in the media library."
+msgstr "0 = para siempre. Solo se purgan las filas del historial; las imágenes permanecen en la biblioteca multimedia."
+
+#: admin/views/settings.php:216
+msgid "Debug logging in WooCommerce → Status → Logs (never logs keys, headers or images)"
+msgstr "Registro de depuración en WooCommerce → Estado → Registros (nunca registra claves, cabeceras ni imágenes)"
+
+#: admin/views/settings.php:217
+msgid "Delete settings, API key and history when the plugin is uninstalled (generated images are never deleted)"
+msgstr "Eliminar la configuración, la clave API y el historial al desinstalar el plugin (las imágenes generadas nunca se eliminan)"
+
+#: admin/views/settings.php:220
+msgid "Save settings"
+msgstr "Guardar configuración"
+
+#: admin/views/settings.php:224
+msgid "System diagnostics"
+msgstr "Diagnóstico del sistema"
+
+#: admin/views/settings.php:228
+msgid "Action Scheduler"
+msgstr "Action Scheduler"
+
+#: admin/views/settings.php:228
+#: admin/views/settings.php:234
+msgid "Available"
+msgstr "Disponible"
+
+#: admin/views/settings.php:228
+#: admin/views/settings.php:233
+msgid "Missing"
+msgstr "Falta"
+
+#: admin/views/settings.php:229
+msgid "Background queue"
+msgstr "Cola en segundo plano"
+
+#: admin/views/settings.php:229
+msgid "Running normally"
+msgstr "Funciona con normalidad"
+
+#: admin/views/settings.php:229
+msgid "Tasks are overdue: WP-Cron or Action Scheduler may not be running"
+msgstr "Hay tareas atrasadas: puede que WP-Cron o Action Scheduler no se estén ejecutando"
+
+#: admin/views/settings.php:230
+msgid "Disabled (DISABLE_WP_CRON): make sure a real cron job calls wp-cron.php"
+msgstr "Desactivado (DISABLE_WP_CRON): asegúrate de que una tarea cron real llame a wp-cron.php"
+
+#: admin/views/settings.php:230
+msgid "Enabled"
+msgstr "Activado"
+
+#: admin/views/settings.php:232
+msgid "PHP memory limit"
+msgstr "Límite de memoria de PHP"
+
+#: admin/views/settings.php:233
+msgid "Image library"
+msgstr "Biblioteca de imágenes"
+
+#: admin/views/settings.php:233
+msgid "GD or Imagick available"
+msgstr "GD o Imagick disponible"
+
+#: admin/views/settings.php:234
+msgid "ZIP export"
+msgstr "Exportación ZIP"
+
+#: admin/views/settings.php:234
+msgid "PHP Zip extension missing"
+msgstr "Falta la extensión Zip de PHP"
+
+#: admin/views/settings.php:235
+msgid "Key encryption"
+msgstr "Cifrado de la clave"
+
+#: admin/views/settings.php:235
+msgid "Unavailable"
+msgstr "No disponible"
+
+#: admin/views/settings.php:243
+#: admin/assets/js/batch.js:621
+msgid "View scheduled actions"
+msgstr "Ver acciones programadas"
+
+#: admin/views/settings.php:247
+#: admin/views/settings.php:253
+msgid "Delete plugin data"
+msgstr "Eliminar datos del plugin"
+
+#: admin/views/settings.php:248
+msgid "Deletes the settings, the stored API key, the generation history and statistics. Products, original photos and generated images in the media library are not deleted."
+msgstr "Elimina la configuración, la clave API guardada, el historial de generación y las estadísticas. No se eliminan los productos, las fotos originales ni las imágenes generadas de la biblioteca multimedia."
+
+#: admin/views/settings.php:252
+msgid "I understand this cannot be undone"
+msgstr "Entiendo que esto no se puede deshacer"
+
+#: admin/views/studio.php:11
+#: includes/class-admin.php:85
+#: includes/class-admin.php:278
+msgid "Creative Studio"
+msgstr "Estudio creativo"
+
+#: admin/views/studio.php:11
+msgid "Turn your product photos into new visuals with Seedream 5.5"
+msgstr "Convierte las fotos de tus productos en nuevas imágenes con Seedream 5.5"
+
+#: admin/views/studio.php:14
+msgid "Loading studio…"
+msgstr "Cargando estudio…"
+
+#: includes/class-admin.php:77
+#: includes/class-admin.php:78
+msgid "Seedream Studio"
+msgstr "Seedream Studio"
+
+#: includes/class-admin.php:223
+#: includes/class-admin.php:233
+#: includes/class-admin.php:243
+#: includes/class-admin.php:253
+msgid "You are not allowed to access this page."
+msgstr "No tienes permiso para acceder a esta página."
+
+#: includes/class-admin.php:294
+msgid "Seedream Studio sections"
+msgstr "Secciones de Seedream Studio"
+
+#: includes/class-admin.php:309
+msgid "API not configured"
+msgstr "API no configurada"
+
+#: includes/class-admin.php:312
+msgid "Last connection test failed"
+msgstr "La última prueba de conexión ha fallado"
+
+#: includes/class-admin.php:315
+msgid "API connected"
+msgstr "API conectada"
+
+#: includes/class-admin.php:339
+msgid "You are not allowed to download this file."
+msgstr "No tienes permiso para descargar este archivo."
+
+#: includes/class-admin.php:362
+msgid "You are not allowed to export this data."
+msgstr "No tienes permiso para exportar estos datos."
+
+#: includes/class-admin.php:379
+msgid "You are not allowed to do this."
+msgstr "No tienes permiso para hacer esto."
+
+#: includes/class-api-client.php:75
+msgid "BytePlus returned an incomplete response without image data. Check the History page before retrying: the request may have been billed."
+msgstr "BytePlus ha devuelto una respuesta incompleta sin datos de imagen. Revisa la página Historial antes de reintentarlo: es posible que la solicitud se haya facturado."
+
+#: includes/class-api-client.php:144
+msgid "Internal error: unsupported API path."
+msgstr "Error interno: ruta de API no compatible."
+
+#: includes/class-api-client.php:150
+#: includes/class-batch-processor.php:98
+#: includes/class-generation-manager.php:339
+msgid "No BytePlus API key is configured. An administrator must add it in Seedream Studio → Settings."
+msgstr "No hay ninguna clave API de BytePlus configurada. Un administrador debe añadirla en Seedream Studio → Configuración."
+
+#: includes/class-api-client.php:172
+msgid "The request could not be encoded as JSON."
+msgstr "No se ha podido codificar la solicitud como JSON."
+
+#: includes/class-api-client.php:201
+msgid "BytePlus returned a response that could not be read. Check the History page before retrying: the request may have been billed."
+msgstr "BytePlus ha devuelto una respuesta que no se ha podido leer. Revisa la página Historial antes de reintentarlo: es posible que la solicitud se haya facturado."
+
+#: includes/class-api-client.php:241
+msgid "BytePlus did not answer before the timeout. The image may still have been generated and billed, so it is not retried automatically. Increase the request timeout in Settings if this happens often."
+msgstr "BytePlus no ha respondido antes de agotarse el tiempo de espera. Es posible que la imagen se haya generado y facturado igualmente, por lo que no se reintenta automáticamente. Aumenta el tiempo de espera de la solicitud en Configuración si ocurre a menudo."
+
+#: includes/class-api-client.php:242
+msgid "BytePlus did not answer before the timeout."
+msgstr "BytePlus no ha respondido antes de agotarse el tiempo de espera."
+
+#: includes/class-api-client.php:253
+msgid "The secure (HTTPS) connection to BytePlus failed. Your server’s CA certificates may be outdated; contact your hosting provider. SSL verification is never disabled by this plugin."
+msgstr "La conexión segura (HTTPS) con BytePlus ha fallado. Puede que los certificados de CA de tu servidor estén desactualizados; contacta con tu proveedor de alojamiento. Este plugin nunca desactiva la verificación SSL."
+
+#: includes/class-api-client.php:260
+msgid "Could not connect to BytePlus. Check that your server can make outbound HTTPS requests to ark.ap-southeast.bytepluses.com."
+msgstr "No se ha podido conectar con BytePlus. Comprueba que tu servidor puede realizar solicitudes HTTPS salientes a ark.ap-southeast.bytepluses.com."
+
+#: includes/class-api-client.php:310
+msgid "BytePlus rejected the API key. Check that it was copied correctly and is still active in the BytePlus console."
+msgstr "BytePlus ha rechazado la clave API. Comprueba que se ha copiado correctamente y que sigue activa en la consola de BytePlus."
+
+#: includes/class-api-client.php:313
+msgid "BytePlus reports a problem with your account status. Contact BytePlus support."
+msgstr "BytePlus informa de un problema con el estado de tu cuenta. Contacta con el soporte de BytePlus."
+
+#: includes/class-api-client.php:316
+msgid "Your BytePlus account has an overdue balance or insufficient funds. Top up your account in the BytePlus Billing Center and try again."
+msgstr "Tu cuenta de BytePlus tiene un saldo vencido o fondos insuficientes. Recarga tu cuenta en el Billing Center de BytePlus y vuelve a intentarlo."
+
+#: includes/class-api-client.php:319
+msgid "The selected Seedream model is not activated for your BytePlus account. Activate it on the ModelArk “Model activation” page."
+msgstr "El modelo de Seedream seleccionado no está activado en tu cuenta de BytePlus. Actívalo en la página «Model activation» de ModelArk."
+
+#: includes/class-api-client.php:322
+msgid "Your account cannot call models by Model ID. Create an inference endpoint in the ModelArk console and enter its Endpoint ID in Settings."
+msgstr "Tu cuenta no puede llamar a los modelos por Model ID. Crea un endpoint de inferencia en la consola de ModelArk e introduce su Endpoint ID en Configuración."
+
+#: includes/class-api-client.php:325
+msgid "The selected model or endpoint does not exist or your account has no access to it."
+msgstr "El modelo o endpoint seleccionado no existe o tu cuenta no tiene acceso a él."
+
+#: includes/class-api-client.php:328
+msgid "BytePlus denied access to this resource. Check your account permissions in the BytePlus console."
+msgstr "BytePlus ha denegado el acceso a este recurso. Comprueba los permisos de tu cuenta en la consola de BytePlus."
+
+#: includes/class-api-client.php:331
+msgid "BytePlus content moderation rejected the prompt, the reference image or the result. Change the prompt or the image and try again."
+msgstr "La moderación de contenido de BytePlus ha rechazado el prompt, la imagen de referencia o el resultado. Cambia el prompt o la imagen y vuelve a intentarlo."
+
+#: includes/class-api-client.php:334
+msgid "BytePlus could not read the reference image. Try another image (JPEG or PNG)."
+msgstr "BytePlus no ha podido leer la imagen de referencia. Prueba con otra imagen (JPEG o PNG)."
+
+#: includes/class-api-client.php:337
+msgid "Your account reached the inference limit set in BytePlus “Safe Experience Mode”. Adjust it on the ModelArk Model activation page."
+msgstr "Tu cuenta ha alcanzado el límite de inferencia definido en el «Safe Experience Mode» de BytePlus. Ajústalo en la página Model activation de ModelArk."
+
+#: includes/class-api-client.php:340
+msgid "Your BytePlus quota for this model is exhausted (for example the free trial). Check the ModelArk console."
+msgstr "Se ha agotado tu cuota de BytePlus para este modelo (por ejemplo, la prueba gratuita). Revisa la consola de ModelArk."
+
+#: includes/class-api-client.php:343
+msgid "BytePlus rate limit reached (images per minute). The request was rejected without generating images; it will be retried later."
+msgstr "Se ha alcanzado el límite de frecuencia de BytePlus (imágenes por minuto). La solicitud se ha rechazado sin generar imágenes; se volverá a intentar más tarde."
+
+#: includes/class-api-client.php:346
+msgid "BytePlus rejected one of the request parameters. See the technical details below."
+msgstr "BytePlus ha rechazado uno de los parámetros de la solicitud. Consulta los detalles técnicos más abajo."
+
+#: includes/class-api-client.php:349
+msgid "BytePlus had an internal error and generated no images. You can retry manually in a few minutes."
+msgstr "BytePlus ha tenido un error interno y no ha generado imágenes. Puedes reintentarlo manualmente dentro de unos minutos."
+
+#: includes/class-api-client.php:351
+msgid "BytePlus returned an unexpected error. See the technical details below."
+msgstr "BytePlus ha devuelto un error inesperado. Consulta los detalles técnicos más abajo."
+
+#: includes/class-batch-processor.php:95
+msgid "Action Scheduler (bundled with WooCommerce) is not available, so batches cannot run."
+msgstr "Action Scheduler (incluido con WooCommerce) no está disponible, por lo que los lotes no se pueden ejecutar."
+
+#: includes/class-batch-processor.php:103
+msgid "This mode is not available for batch processing."
+msgstr "Este modo no está disponible para el procesamiento por lotes."
+
+#: includes/class-batch-processor.php:109
+msgid "Select at least one product."
+msgstr "Selecciona al menos un producto."
+
+#. translators: %d: maximum products per batch.
+#: includes/class-batch-processor.php:113
+#, php-format
+msgid "A batch can include at most %d products (see Settings)."
+msgstr "Un lote puede incluir como máximo %d productos (consulta la configuración)."
+
+#: includes/class-batch-processor.php:125
+msgid "Product not found or not editable."
+msgstr "Producto no encontrado o no editable."
+
+#: includes/class-batch-processor.php:140
+msgid "The product has no main image to use as reference."
+msgstr "El producto no tiene una imagen principal que usar como referencia."
+
+#: includes/class-batch-processor.php:153
+msgid "None of the selected products can be processed."
+msgstr "No se puede procesar ninguno de los productos seleccionados."
+
+#: includes/class-batch-processor.php:369
+msgid "This batch is not running."
+msgstr "Este lote no está en curso."
+
+#: includes/class-batch-processor.php:397
+msgid "Only paused batches can be resumed."
+msgstr "Solo se pueden reanudar los lotes en pausa."
+
+#: includes/class-batch-processor.php:414
+#: includes/class-rest-controller.php:732
+msgid "Batch not found."
+msgstr "Lote no encontrado."
+
+#: includes/class-batch-processor.php:417
+msgid "Wait until the cancellation finishes."
+msgstr "Espera a que termine la cancelación."
+
+#: includes/class-credentials.php:95
+msgid "The API key format is not valid. Paste the key exactly as shown in the BytePlus console."
+msgstr "El formato de la clave API no es válido. Pega la clave exactamente como aparece en la consola de BytePlus."
+
+#: includes/class-generation-manager.php:109
+msgid "Commercial photo"
+msgstr "Fotografía comercial"
+
+#: includes/class-generation-manager.php:110
+msgid "Lifestyle"
+msgstr "Lifestyle"
+
+#: includes/class-generation-manager.php:111
+msgid "Consecutive edit"
+msgstr "Edición consecutiva"
+
+#: includes/class-generation-manager.php:112
+msgid "Transparent PNG"
+msgstr "PNG transparente"
+
+#: includes/class-generation-manager.php:113
+msgid "Layer decomposition"
+msgstr "Separación en capas"
+
+#: includes/class-generation-manager.php:114
+msgid "Ad creative"
+msgstr "Creatividad publicitaria"
+
+#: includes/class-generation-manager.php:115
+msgid "Free prompt"
+msgstr "Prompt libre"
+
+#: includes/class-generation-manager.php:132
+msgid "Unknown generation mode."
+msgstr "Modo de generación desconocido."
+
+#: includes/class-generation-manager.php:138
+msgid "Select an existing WooCommerce product first."
+msgstr "Primero selecciona un producto de WooCommerce existente."
+
+#: includes/class-generation-manager.php:141
+#: includes/class-rest-controller.php:329
+#: includes/class-rest-controller.php:357
+msgid "You are not allowed to edit this product."
+msgstr "No tienes permiso para editar este producto."
+
+#: includes/class-generation-manager.php:147
+msgid "No model is configured."
+msgstr "No hay ningún modelo configurado."
+
+#. translators: %d: maximum characters.
+#: includes/class-generation-manager.php:154
+#, php-format
+msgid "The prompt is too long (maximum %d characters)."
+msgstr "El prompt es demasiado largo (máximo %d caracteres)."
+
+#: includes/class-generation-manager.php:159
+msgid "Write a prompt describing what to generate."
+msgstr "Escribe un prompt que describa lo que quieres generar."
+
+#: includes/class-generation-manager.php:168
+msgid "Select a reference image."
+msgstr "Selecciona una imagen de referencia."
+
+#: includes/class-generation-manager.php:171
+msgid "The selected reference image is not available for this product."
+msgstr "La imagen de referencia seleccionada no está disponible para este producto."
+
+#: includes/class-generation-manager.php:212
+msgid "Unsupported aspect ratio."
+msgstr "Relación de aspecto no compatible."
+
+#: includes/class-generation-manager.php:217
+msgid "The selected size is not supported by the model."
+msgstr "El modelo no admite el tamaño seleccionado."
+
+#: includes/class-generation-manager.php:229
+msgid "The selected model cannot create transparent images from text only. Use a reference image or Seedream 5.5."
+msgstr "El modelo seleccionado no puede crear imágenes transparentes solo a partir de texto. Usa una imagen de referencia o Seedream 5.5."
+
+#: includes/class-generation-manager.php:234
+msgid "Seedream 5.0 needs a PNG reference with an alpha channel for transparent output. Use Seedream 5.5 for regular photos."
+msgstr "Seedream 5.0 necesita una referencia PNG con canal alfa para generar imágenes transparentes. Usa Seedream 5.5 para fotos normales."
+
+#. translators: 1: images used today, 2: daily limit.
+#: includes/class-generation-manager.php:320
+#, php-format
+msgid "Daily image limit reached (%1$d of %2$d images used or reserved today). An administrator can change the limit in Settings."
+msgstr "Se ha alcanzado el límite diario de imágenes (%1$d de %2$d imágenes usadas o reservadas hoy). Un administrador puede cambiar el límite en Configuración."
+
+#: includes/class-generation-manager.php:466
+msgid "BytePlus answered successfully but returned no images."
+msgstr "BytePlus ha respondido correctamente, pero no ha devuelto ninguna imagen."
+
+#. translators: 1: failed images, 2: first error message.
+#: includes/class-generation-manager.php:487
+#, php-format
+msgid "%1$d image(s) were generated but could not be saved: %2$s You can retry the download for up to 24 hours."
+msgstr "Se han generado %1$d imagen(es), pero no se han podido guardar: %2$s Puedes reintentar la descarga durante un máximo de 24 horas."
+
+#: includes/class-generation-manager.php:520
+msgid "An unexpected error occurred while processing the job."
+msgstr "Se ha producido un error inesperado al procesar la tarea."
+
+#: includes/class-generation-manager.php:686
+msgid "The temporary BytePlus URL has expired."
+msgstr "La URL temporal de BytePlus ha caducado."
+
+#: includes/class-generation-manager.php:753
+msgid "There are no pending downloads for this job."
+msgstr "No hay descargas pendientes para esta tarea."
+
+#: includes/class-generation-manager.php:783
+msgid "Only failed, interrupted or cancelled jobs can be retried."
+msgstr "Solo se pueden reintentar las tareas fallidas, interrumpidas o canceladas."
+
+#: includes/class-image-preparer.php:38
+msgid "The reference image could not be read. It may be corrupted or in an unsupported format."
+msgstr "No se ha podido leer la imagen de referencia. Puede que esté dañada o en un formato no compatible."
+
+#: includes/class-image-preparer.php:61
+#: includes/class-image-preparer.php:148
+msgid "The reference image could not be converted."
+msgstr "No se ha podido convertir la imagen de referencia."
+
+#: includes/class-image-preparer.php:72
+msgid "The reference image is larger than 30 MB, the maximum accepted by BytePlus."
+msgstr "La imagen de referencia supera los 30 MB, el máximo que acepta BytePlus."
+
+#: includes/class-image-preparer.php:83
+msgid "The reference image could not be read from disk."
+msgstr "No se ha podido leer la imagen de referencia desde el disco."
+
+#: includes/class-image-preparer.php:108
+msgid "The selected reference image does not exist in the media library."
+msgstr "La imagen de referencia seleccionada no existe en la biblioteca multimedia."
+
+#: includes/class-image-preparer.php:114
+msgid "The reference image file is not accessible on the server."
+msgstr "El archivo de la imagen de referencia no es accesible en el servidor."
+
+#: includes/class-image-preparer.php:132
+msgid "The server has no image library (GD or Imagick) able to process the reference image."
+msgstr "El servidor no tiene ninguna biblioteca de imágenes (GD o Imagick) capaz de procesar la imagen de referencia."
+
+#: includes/class-image-preparer.php:167
+msgid "The server does not have enough PHP memory to send this reference image. Use a smaller image or increase WP_MAX_MEMORY_LIMIT."
+msgstr "El servidor no tiene suficiente memoria PHP para enviar esta imagen de referencia. Usa una imagen más pequeña o aumenta WP_MAX_MEMORY_LIMIT."
+
+#: includes/class-image-preparer.php:179
+msgid "The reference image aspect ratio must be between 1:16 and 16:1."
+msgstr "La relación de aspecto de la imagen de referencia debe estar entre 1:16 y 16:1."
+
+#: includes/class-image-preparer.php:183
+msgid "Layer decomposition needs an image of at least 512×512 pixels in total area."
+msgstr "La separación en capas necesita una imagen con un área total de al menos 512×512 píxeles."
+
+#: includes/class-image-preparer.php:184
+msgid "The reference image is too small (each side must be larger than 14 pixels)."
+msgstr "La imagen de referencia es demasiado pequeña (cada lado debe medir más de 14 píxeles)."
+
+#: includes/class-image-preparer.php:186
+msgid "The reference image dimensions could not be determined."
+msgstr "No se han podido determinar las dimensiones de la imagen de referencia."
+
+#: includes/class-job-repository.php:199
+msgid "Cancelled before being sent to BytePlus. Not billed."
+msgstr "Cancelada antes de enviarse a BytePlus. No facturada."
+
+#: includes/class-job-repository.php:228
+msgid "The process stopped while waiting for BytePlus. The request may have been sent and billed, so it is not retried automatically. Retry it manually if no result appears."
+msgstr "El proceso se detuvo mientras esperaba a BytePlus. Es posible que la solicitud se haya enviado y facturado, por lo que no se reintenta automáticamente. Reinténtala manualmente si no aparece ningún resultado."
+
+#: includes/class-layer-manager.php:134
+msgid "The PHP Zip extension is not available on this server, so the ZIP cannot be created. Download the layers individually from the media library."
+msgstr "La extensión Zip de PHP no está disponible en este servidor, por lo que no se puede crear el ZIP. Descarga las capas por separado desde la biblioteca multimedia."
+
+#: includes/class-layer-manager.php:138
+msgid "This job has no saved layers."
+msgstr "Esta tarea no tiene capas guardadas."
+
+#: includes/class-layer-manager.php:145
+msgid "The ZIP file could not be created."
+msgstr "No se ha podido crear el archivo ZIP."
+
+#. translators: 1: product name, 2: generation mode label.
+#: includes/class-media-manager.php:82
+#, php-format
+msgid "%1$s — Seedream %2$s"
+msgstr "%1$s — Seedream %2$s"
+
+#: includes/class-media-manager.php:86
+msgid "Seedream result"
+msgstr "Resultado de Seedream"
+
+#: includes/class-media-manager.php:99
+msgid "The image was generated but could not be saved in the media library. Check the uploads folder permissions and free disk space."
+msgstr "La imagen se ha generado, pero no se ha podido guardar en la biblioteca multimedia. Comprueba los permisos de la carpeta uploads y el espacio libre en disco."
+
+#: includes/class-media-manager.php:183
+#: includes/class-media-manager.php:201
+msgid "Invalid product or image."
+msgstr "Producto o imagen no válidos."
+
+#: includes/class-media-manager.php:238
+msgid "Invalid product."
+msgstr "Producto no válido."
+
+#: includes/class-media-manager.php:242
+msgid "This product images were never changed by Seedream Studio, so there is nothing to restore."
+msgstr "Seedream Studio nunca ha modificado las imágenes de este producto, así que no hay nada que restaurar."
+
+#: includes/class-media-manager.php:276
+msgid "Only images created by Seedream Studio can be deleted from here. Original photos are never deleted."
+msgstr "Desde aquí solo se pueden eliminar imágenes creadas por Seedream Studio. Las fotos originales nunca se eliminan."
+
+#: includes/class-media-manager.php:280
+msgid "This image is currently used by the product (main image or gallery). Restore the original or remove it from the gallery first."
+msgstr "El producto está usando esta imagen (imagen principal o galería). Primero restaura el original o quítala de la galería."
+
+#: includes/class-media-manager.php:283
+msgid "You are not allowed to delete this image."
+msgstr "No tienes permiso para eliminar esta imagen."
+
+#: includes/class-plugin.php:209
+msgid "WooCommerce is not installed or not active. Install and activate WooCommerce to use Seedream Studio. Your existing data is kept."
+msgstr "WooCommerce no está instalado o no está activo. Instala y activa WooCommerce para usar Seedream Studio. Tus datos existentes se conservan."
+
+#: includes/class-privacy.php:31
+msgid "This store uses Seedream Studio for WooCommerce in its administration area to create product images with the BytePlus ModelArk API. When a store administrator generates an image, the product photo used as reference and the text instructions (prompt) are sent to BytePlus (BytePlus Pte. Ltd.) for processing. Customer data is not sent."
+msgstr "Esta tienda usa Seedream Studio for WooCommerce en su área de administración para crear imágenes de producto con la API de BytePlus ModelArk. Cuando un administrador de la tienda genera una imagen, la foto del producto usada como referencia y las instrucciones de texto (prompt) se envían a BytePlus (BytePlus Pte. Ltd.) para su procesamiento. No se envían datos de clientes."
+
+#: includes/class-privacy.php:32
+msgid "If enabled, a non-reversible hashed identifier of the store user who made the request is also sent, as recommended by BytePlus for abuse prevention. Processing by BytePlus is governed by the BytePlus terms and privacy policy published on byteplus.com."
+msgstr "Si está activado, también se envía un identificador irreversible (hash) del usuario de la tienda que hizo la solicitud, como recomienda BytePlus para prevenir abusos. El tratamiento por parte de BytePlus se rige por las condiciones y la política de privacidad de BytePlus publicadas en byteplus.com."
+
+#: includes/class-prompt-library.php:22
+msgid "Keep the product exactly as it is: its shape, proportions, materials, colors and logo. Place it on a modern studio table, natural side lighting, clean background and soft depth of field. Professional commercial photography for an online store."
+msgstr "Mantén exactamente el producto, su forma, proporciones, materiales, colores y logotipo. Colócalo sobre una mesa de estudio moderna, iluminación natural lateral, fondo limpio y profundidad de campo suave. Fotografía comercial profesional para una tienda online."
+
+#: includes/class-prompt-library.php:31
+msgid "Keep the product exactly as it is: shape, proportions, materials, colors and logo."
+msgstr "Mantén exactamente el producto: forma, proporciones, materiales, colores y logotipo."
+
+#: includes/class-prompt-library.php:34
+msgid "Modern desk"
+msgstr "Escritorio moderno"
+
+#: includes/class-prompt-library.php:35
+msgid "Place the product on a tidy modern desk with a laptop, a plant and a coffee cup, soft morning window light, realistic lifestyle photography."
+msgstr "Coloca el producto sobre un escritorio moderno y ordenado con un portátil, una planta y una taza de café, suave luz matinal de ventana, fotografía lifestyle realista."
+
+#: includes/class-prompt-library.php:38
+msgid "Photo studio"
+msgstr "Estudio fotográfico"
+
+#: includes/class-prompt-library.php:39
+msgid "Place the product in a professional photo studio with a seamless paper backdrop, softbox lighting and a subtle floor reflection."
+msgstr "Coloca el producto en un estudio fotográfico profesional con un fondo de papel continuo, iluminación con softbox y un sutil reflejo en el suelo."
+
+#: includes/class-prompt-library.php:42
+msgid "Urban scene"
+msgstr "Escenario urbano"
+
+#: includes/class-prompt-library.php:43
+msgid "Place the product in a stylish urban street scene at golden hour, concrete and glass textures, shallow depth of field, editorial lifestyle photography."
+msgstr "Coloca el producto en una elegante escena callejera urbana durante la hora dorada, texturas de hormigón y cristal, poca profundidad de campo, fotografía lifestyle editorial."
+
+#: includes/class-prompt-library.php:46
+msgid "Nature"
+msgstr "Naturaleza"
+
+#: includes/class-prompt-library.php:47
+msgid "Place the product outdoors on a natural stone surrounded by moss and soft foliage, diffused daylight, fresh and organic atmosphere."
+msgstr "Coloca el producto al aire libre sobre una piedra natural rodeada de musgo y follaje suave, luz diurna difusa, ambiente fresco y orgánico."
+
+#: includes/class-prompt-library.php:50
+msgid "Sports setting"
+msgstr "Ambiente deportivo"
+
+#: includes/class-prompt-library.php:51
+msgid "Place the product in an energetic sports setting, gym or running track, dynamic lighting and motion feeling, high-contrast commercial photography."
+msgstr "Coloca el producto en un ambiente deportivo lleno de energía, como un gimnasio o una pista de atletismo, iluminación dinámica y sensación de movimiento, fotografía comercial de alto contraste."
+
+#: includes/class-prompt-library.php:54
+msgid "Premium setting"
+msgstr "Entorno premium"
+
+#: includes/class-prompt-library.php:55
+msgid "Place the product on a black marble pedestal with elegant gold accents, dramatic rim lighting and a dark luxurious background, high-end advertising photography."
+msgstr "Coloca el producto sobre un pedestal de mármol negro con elegantes detalles dorados, iluminación de contorno dramática y un fondo oscuro y lujoso, fotografía publicitaria de alta gama."
+
+#: includes/class-prompt-library.php:68
+msgid "Dark studio background"
+msgstr "Fondo de estudio oscuro"
+
+#: includes/class-prompt-library.php:69
+msgid "Change only the background to a dark studio background. Keep the product, its position, lighting on the product and every other detail unchanged."
+msgstr "Cambia únicamente el fondo por un estudio oscuro. Mantén sin cambios el producto, su posición, la iluminación sobre el producto y cualquier otro detalle."
+
+#: includes/class-prompt-library.php:72
+msgid "Soft blue light from the left"
+msgstr "Luz azul suave desde la izquierda"
+
+#: includes/class-prompt-library.php:73
+msgid "Add soft blue lighting coming from the left side. Keep the product, the background and the composition unchanged."
+msgstr "Añade una iluminación azul suave que llegue desde el lado izquierdo. Mantén sin cambios el producto, el fondo y la composición."
+
+#: includes/class-prompt-library.php:76
+msgid "Water droplets around"
+msgstr "Partículas de agua alrededor"
+
+#: includes/class-prompt-library.php:77
+msgid "Add small water droplets and particles floating around the product. Keep the product itself, the background and the lighting unchanged."
+msgstr "Añade pequeñas gotas y partículas de agua flotando alrededor del producto. Mantén sin cambios el propio producto, el fondo y la iluminación."
+
+#: includes/class-prompt-library.php:80
+msgid "Matte grey stone surface"
+msgstr "Superficie de piedra gris mate"
+
+#: includes/class-prompt-library.php:81
+msgid "Change the surface under the product to matte grey stone. Keep the product, the background and the lighting unchanged."
+msgstr "Cambia la superficie bajo el producto por piedra gris mate. Mantén sin cambios el producto, el fondo y la iluminación."
+
+#: includes/class-prompt-library.php:84
+msgid "Adapt to vertical format"
+msgstr "Adaptar a formato vertical"
+
+#: includes/class-prompt-library.php:85
+msgid "Adapt the composition to a vertical 9:16 format, extending the scene naturally above and below. Keep the product and the style unchanged."
+msgstr "Adapta la composición a un formato vertical 9:16, ampliando la escena de forma natural por arriba y por abajo. Mantén sin cambios el producto y el estilo."
+
+#: includes/class-prompt-library.php:95
+msgid "Extract the product and place it on a fully transparent background. Keep the product exactly the same: shape, proportions, materials, colors, logo and details. Clean, sharp edges, no background, no floor and no cast shadow. Set a transparent background."
+msgstr "Extrae el producto y colócalo sobre un fondo totalmente transparente. Mantén el producto exactamente igual: forma, proporciones, materiales, colores, logotipo y detalles. Bordes limpios y nítidos, sin fondo, sin suelo y sin sombra proyectada. Establece un fondo transparente."
+
+#: includes/class-prompt-library.php:102
+msgid "A product sticker-style illustration on a transparent background. Clean sharp edges, no background. Set a transparent background."
+msgstr "Una ilustración del producto con estilo de pegatina sobre un fondo transparente. Bordes limpios y nítidos, sin fondo. Establece un fondo transparente."
+
+#: includes/class-prompt-library.php:109
+msgid "Separate the product, the background and any text into complete, independent layers. Preserve the appearance, colors and original position of each element, and naturally fill the areas left in the base image."
+msgstr "Separa el producto, el fondo y cualquier texto en capas completas e independientes. Conserva el aspecto, los colores y la posición original de cada elemento, y rellena de forma natural las zonas que queden vacías en la imagen base."
+
+#: includes/class-prompt-library.php:119
+msgid "Clean and minimal"
+msgstr "Limpio y minimalista"
+
+#: includes/class-prompt-library.php:120
+msgid "Bold and vibrant"
+msgstr "Atrevido y vibrante"
+
+#: includes/class-prompt-library.php:121
+msgid "Premium and elegant"
+msgstr "Premium y elegante"
+
+#: includes/class-prompt-library.php:122
+msgid "Playful and colorful"
+msgstr "Divertido y colorido"
+
+#: includes/class-prompt-library.php:123
+msgid "Modern tech, dark gradient"
+msgstr "Tecnológico moderno, degradado oscuro"
+
+#: includes/class-prompt-library.php:135
+msgid "Square 1:1"
+msgstr "Cuadrado 1:1"
+
+#: includes/class-prompt-library.php:137
+msgid "square"
+msgstr "cuadrada"
+
+#: includes/class-prompt-library.php:140
+msgid "Horizontal 16:9"
+msgstr "Horizontal 16:9"
+
+#: includes/class-prompt-library.php:142
+msgid "horizontal"
+msgstr "horizontal"
+
+#: includes/class-prompt-library.php:145
+msgid "Vertical 9:16"
+msgstr "Vertical 9:16"
+
+#: includes/class-prompt-library.php:147
+msgid "vertical"
+msgstr "vertical"
+
+#. translators: %s: format word (square, horizontal, vertical).
+#: includes/class-prompt-library.php:166
+#, php-format
+msgid "Create a %s advertising creative using this product. Keep the product intact: shape, proportions, colors and logo."
+msgstr "Crea una creatividad publicitaria %s con este producto. Mantén el producto intacto: forma, proporciones, colores y logotipo."
+
+#. translators: %s: headline text.
+#: includes/class-prompt-library.php:171
+#, php-format
+msgid "Add the headline \"%s\" as large, highly legible text."
+msgstr "Añade el titular \"%s\" como texto grande y muy legible."
+
+#. translators: %s: subtitle text.
+#: includes/class-prompt-library.php:175
+#, php-format
+msgid "Below it, add the subtitle \"%s\"."
+msgstr "Debajo, añade el subtítulo \"%s\"."
+
+#. translators: %s: call to action text.
+#: includes/class-prompt-library.php:179
+#, php-format
+msgid "Add a small call-to-action button with the text \"%s\"."
+msgstr "Añade un pequeño botón de llamada a la acción con el texto \"%s\"."
+
+#. translators: %s: visual style.
+#: includes/class-prompt-library.php:182
+#, php-format
+msgid "Visual style: %s. Clean layout with a clear visual hierarchy and correctly spelled text."
+msgstr "Estilo visual: %s. Diseño limpio con una jerarquía visual clara y texto sin faltas de ortografía."
+
+#: includes/class-rest-controller.php:170
+msgid "Job not found."
+msgstr "Tarea no encontrada."
+
+#: includes/class-rest-controller.php:173
+msgid "You are not allowed to access this job."
+msgstr "No tienes permiso para acceder a esta tarea."
+
+#: includes/class-rest-controller.php:187
+msgid "Result not found."
+msgstr "Resultado no encontrado."
+
+#: includes/class-rest-controller.php:190
+msgid "You are not allowed to modify this product."
+msgstr "No tienes permiso para modificar este producto."
+
+#: includes/class-rest-controller.php:333
+msgid "Product not found."
+msgstr "Producto no encontrado."
+
+#: includes/class-rest-controller.php:492
+msgid "Batch jobs are processed in the background."
+msgstr "Las tareas de los lotes se procesan en segundo plano."
+
+#: includes/class-rest-controller.php:514
+msgid "Retry batch items from the Batch Processing page."
+msgstr "Reintenta los elementos del lote desde la página Procesamiento por lotes."
+
+#: includes/class-rest-controller.php:597
+msgid "Invalid review status."
+msgstr "Estado de revisión no válido."
+
+#: includes/class-rest-controller.php:813
+msgid "Connection OK. The API key is valid and the selected model is visible to your account. Activation is confirmed on the first generation."
+msgstr "Conexión correcta. La clave API es válida y el modelo seleccionado es visible para tu cuenta. La activación se confirma en la primera generación."
+
+#: includes/class-rest-controller.php:815
+msgid "Connection OK. The API key is valid. Custom Endpoint IDs cannot be checked with the model list; they are verified on the first generation."
+msgstr "Conexión correcta. La clave API es válida. Los ID de endpoint personalizados no se pueden comprobar con la lista de modelos; se verifican en la primera generación."
+
+#: includes/class-rest-controller.php:816
+msgid "Connection OK, but the selected model is not listed for your account. Activate it in the ModelArk console."
+msgstr "Conexión correcta, pero el modelo seleccionado no aparece en la lista de tu cuenta. Actívalo en la consola de ModelArk."
+
+#: includes/class-safe-downloader.php:44
+msgid "Could not create a temporary file. Check that the server temp directory is writable."
+msgstr "No se ha podido crear un archivo temporal. Comprueba que el directorio temporal del servidor tiene permisos de escritura."
+
+#: includes/class-safe-downloader.php:65
+msgid "The generated image could not be downloaded from BytePlus. You can retry the download from the job for up to 24 hours."
+msgstr "No se ha podido descargar la imagen generada desde BytePlus. Puedes reintentar la descarga desde la tarea durante un máximo de 24 horas."
+
+#: includes/class-safe-downloader.php:88
+msgid "The temporary BytePlus image URL has expired or is no longer accessible (URLs are valid for 24 hours)."
+msgstr "La URL temporal de la imagen de BytePlus ha caducado o ya no es accesible (las URL son válidas durante 24 horas)."
+
+#: includes/class-safe-downloader.php:89
+msgid "The generated image could not be downloaded from BytePlus."
+msgstr "No se ha podido descargar la imagen generada desde BytePlus."
+
+#: includes/class-safe-downloader.php:101
+msgid "The image download was redirected too many times or to an invalid address."
+msgstr "La descarga de la imagen se ha redirigido demasiadas veces o a una dirección no válida."
+
+#: includes/class-safe-downloader.php:115
+msgid "The downloaded image is empty."
+msgstr "La imagen descargada está vacía."
+
+#: includes/class-safe-downloader.php:119
+msgid "The downloaded image exceeds the maximum allowed size."
+msgstr "La imagen descargada supera el tamaño máximo permitido."
+
+#: includes/class-safe-downloader.php:126
+msgid "The downloaded file is not a valid image (corrupted or unexpected format)."
+msgstr "El archivo descargado no es una imagen válida (está dañado o tiene un formato inesperado)."
+
+#: includes/class-safe-downloader.php:147
+msgid "The image URL returned by the API was rejected for security reasons (only public HTTPS addresses are allowed)."
+msgstr "La URL de imagen devuelta por la API se ha rechazado por motivos de seguridad (solo se permiten direcciones HTTPS públicas)."
+
+#: includes/class-safe-downloader.php:286
+msgid "There is not enough free disk space on the server to save the generated images."
+msgstr "No hay suficiente espacio libre en el disco del servidor para guardar las imágenes generadas."
+
+#: includes/class-settings.php:180
+msgid "The custom Endpoint ID is not valid, so the default Seedream 5.5 model was selected."
+msgstr "El ID de endpoint personalizado no es válido, así que se ha seleccionado el modelo predeterminado Seedream 5.5."
+
+#: includes/class-settings.php:205
+msgid "The estimated cost per image must be a number between 0 and 1000."
+msgstr "El coste estimado por imagen debe ser un número entre 0 y 1000."
+
+#: includes/class-settings.php:234
+msgid "The stored API key was removed."
+msgstr "Se ha eliminado la clave API guardada."
+
+#: includes/class-settings.php:247
+msgid "API key saved and encrypted. Use “Test connection” to verify it."
+msgstr "Clave API guardada y cifrada. Usa «Probar conexión» para verificarla."
+
+#. translators: %s: minimum PHP version.
+#: seedream-studio-for-woocommerce.php:39
+#, php-format
+msgid "Seedream Studio for WooCommerce requires PHP %s or newer. The plugin is inactive."
+msgstr "Seedream Studio for WooCommerce requiere PHP %s o superior. El plugin está inactivo."
+
+#: admin/assets/js/batch.js:57
+#: admin/assets/js/studio.js:59
+#: admin/assets/js/studio.js:102
+msgid "Products"
+msgstr "Productos"
+
+#: admin/assets/js/batch.js:65
+#: admin/assets/js/studio.js:91
+msgid "Category"
+msgstr "Categoría"
+
+#: admin/assets/js/batch.js:69
+#: admin/assets/js/studio.js:97
+msgid "All categories"
+msgstr "Todas las categorías"
+
+#: admin/assets/js/batch.js:81
+msgid "1. Select products"
+msgstr "1. Selecciona productos"
+
+#: admin/assets/js/batch.js:91
+#: admin/assets/js/studio.js:80
+msgid "Search name, SKU or #ID"
+msgstr "Buscar por nombre, SKU o #ID"
+
+#: admin/assets/js/batch.js:92
+#: admin/assets/js/studio.js:81
+msgid "Search products"
+msgstr "Buscar productos"
+
+#: admin/assets/js/batch.js:100
+msgid "Select visible"
+msgstr "Seleccionar visibles"
+
+#: admin/assets/js/batch.js:101
+msgid "Clear"
+msgstr "Limpiar"
+
+#. translators: %d: max products.
+#: admin/assets/js/batch.js:150
+#, js-format
+msgid "A batch can include at most %d products."
+msgstr "Un lote puede incluir como máximo %d productos."
+
+#. translators: %d: selected products.
+#: admin/assets/js/batch.js:171
+#, js-format
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] "%d seleccionado"
+msgstr[1] "%d seleccionados"
+
+#: admin/assets/js/batch.js:180
+msgid "No image"
+msgstr "Sin imagen"
+
+#: admin/assets/js/batch.js:184
+#: admin/assets/js/studio.js:154
+msgid "No products found."
+msgstr "No se han encontrado productos."
+
+#: admin/assets/js/batch.js:190
+#: admin/assets/js/studio.js:162
+msgid "Load more"
+msgstr "Cargar más"
+
+#: admin/assets/js/batch.js:213
+msgid "Generation mode"
+msgstr "Modo de generación"
+
+#: admin/assets/js/batch.js:241
+msgid "Use each product’s main image as reference"
+msgstr "Usar la imagen principal de cada producto como referencia"
+
+#: admin/assets/js/batch.js:249
+#: admin/assets/js/studio.js:934
+msgid "Headline"
+msgstr "Titular"
+
+#: admin/assets/js/batch.js:249
+#: admin/assets/js/studio.js:935
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+#: admin/assets/js/batch.js:249
+#: admin/assets/js/studio.js:936
+msgid "Call to action"
+msgstr "Llamada a la acción"
+
+#: admin/assets/js/batch.js:253
+#: admin/assets/js/studio.js:941
+msgid "Visual style"
+msgstr "Estilo visual"
+
+#: admin/assets/js/batch.js:257
+#: admin/assets/js/studio.js:948
+msgid "Format"
+msgstr "Formato"
+
+#: admin/assets/js/batch.js:265
+msgid "Common prompt"
+msgstr "Prompt común"
+
+#: admin/assets/js/batch.js:267
+msgid "Common prompt (applied to every product)"
+msgstr "Prompt común (se aplica a todos los productos)"
+
+#: admin/assets/js/batch.js:277
+#: admin/assets/js/studio.js:1030
+#: admin/assets/js/studio.js:1039
+msgid "Resolution"
+msgstr "Resolución"
+
+#: admin/assets/js/batch.js:279
+#: admin/assets/js/studio.js:1044
+msgid "Aspect ratio"
+msgstr "Relación de aspecto"
+
+#: admin/assets/js/batch.js:279
+#: admin/assets/js/studio.js:1045
+#: admin/assets/js/studio.js:1059
+msgid "Automatic"
+msgstr "Automática"
+
+#: admin/assets/js/batch.js:281
+#: admin/assets/js/studio.js:1056
+msgid "Output format"
+msgstr "Formato de salida"
+
+#: admin/assets/js/batch.js:282
+msgid "Results per product"
+msgstr "Resultados por producto"
+
+#: admin/assets/js/batch.js:290
+msgid "Replace each product’s main image with its result automatically (originals can be restored)"
+msgstr "Sustituir automáticamente la imagen principal de cada producto por su resultado (los originales se pueden restaurar)"
+
+#: admin/assets/js/batch.js:292
+msgid "Results are saved to the media library and linked to each product for review. Main images are not replaced."
+msgstr "Los resultados se guardan en la biblioteca multimedia y se vinculan a cada producto para su revisión. Las imágenes principales no se sustituyen."
+
+#: admin/assets/js/batch.js:296
+msgid "Review and start batch"
+msgstr "Revisar e iniciar lote"
+
+#: admin/assets/js/batch.js:299
+msgid "2. Configure"
+msgstr "2. Configura"
+
+#. translators: 1: products, 2: requests.
+#: admin/assets/js/batch.js:308
+#, js-format
+msgid "%1$d products · %2$d requests"
+msgstr "%1$d productos · %2$d solicitudes"
+
+#: admin/assets/js/batch.js:325
+#: admin/assets/js/studio.js:1181
+msgid "Write a prompt first."
+msgstr "Escribe primero un prompt."
+
+#: admin/assets/js/batch.js:330
+msgid "Start batch?"
+msgstr "¿Iniciar el lote?"
+
+#. translators: 1: mode, 2: products, 3: requests.
+#: admin/assets/js/batch.js:334
+#, js-format
+msgid "Mode: %1$s · %2$d products · %3$d requests to BytePlus."
+msgstr "Modo: %1$s · %2$d productos · %3$d solicitudes a BytePlus."
+
+#: admin/assets/js/batch.js:336
+msgid "Products are processed one by one in the background with Action Scheduler; you can close this page. Pending items can be cancelled at any time; a request already sent to BytePlus cannot be cancelled."
+msgstr "Los productos se procesan uno a uno en segundo plano con Action Scheduler; puedes cerrar esta página. Los elementos pendientes se pueden cancelar en cualquier momento; una solicitud ya enviada a BytePlus no se puede cancelar."
+
+#: admin/assets/js/batch.js:338
+msgid "Start batch"
+msgstr "Iniciar lote"
+
+#: admin/assets/js/batch.js:362
+msgid "Batch queued. Processing runs in the background."
+msgstr "Lote en cola. El procesamiento se ejecuta en segundo plano."
+
+#. translators: %d: skipped products.
+#: admin/assets/js/batch.js:364
+#, js-format
+msgid "%d product was skipped (see details)."
+msgid_plural "%d products were skipped (see details)."
+msgstr[0] "Se ha omitido %d producto (consulta los detalles)."
+msgstr[1] "Se han omitido %d productos (consulta los detalles)."
+
+#. translators: %d: count.
+#: admin/assets/js/batch.js:409
+#, js-format
+msgid "%d completed"
+msgstr "%d completados"
+
+#. translators: %d: count.
+#: admin/assets/js/batch.js:410
+#, js-format
+msgid "%d processing"
+msgstr "%d en proceso"
+
+#. translators: %d: count.
+#: admin/assets/js/batch.js:411
+#, js-format
+msgid "%d pending"
+msgstr "%d pendientes"
+
+#. translators: %d: count.
+#: admin/assets/js/batch.js:412
+#, js-format
+msgid "%d errors"
+msgstr "%d errores"
+
+#. translators: %d: count.
+#: admin/assets/js/batch.js:413
+#, js-format
+msgid "%d interrupted"
+msgstr "%d interrumpidos"
+
+#. translators: %d: count.
+#: admin/assets/js/batch.js:414
+#, js-format
+msgid "%d cancelled"
+msgstr "%d cancelados"
+
+#: admin/assets/js/batch.js:423
+#: admin/assets/js/common.js:276
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: admin/assets/js/batch.js:424
+msgid "Resume"
+msgstr "Reanudar"
+
+#. translators: %d: items.
+#: admin/assets/js/batch.js:425
+#, js-format
+msgid "Retry %d"
+msgstr "Reintentar %d"
+
+#: admin/assets/js/batch.js:431
+#: admin/assets/js/batch.js:448
+msgid "Batches"
+msgstr "Lotes"
+
+#: admin/assets/js/batch.js:431
+msgid "No batches yet"
+msgstr "Aún no hay lotes"
+
+#: admin/assets/js/batch.js:431
+msgid "Select products above, configure the generation and start your first batch."
+msgstr "Selecciona productos arriba, configura la generación e inicia tu primer lote."
+
+#. translators: 1: done, 2: total.
+#: admin/assets/js/batch.js:441
+#, js-format
+msgid "%1$d of %2$d processed"
+msgstr "%1$d de %2$d procesados"
+
+#: admin/assets/js/batch.js:443
+msgid "Details"
+msgstr "Detalles"
+
+#: admin/assets/js/batch.js:448
+msgid "Refresh"
+msgstr "Actualizar"
+
+#: admin/assets/js/batch.js:455
+msgid "Batch"
+msgstr "Lote"
+
+#: admin/assets/js/batch.js:455
+#: admin/assets/js/history.js:187
+#: admin/assets/js/history.js:357
+msgid "Mode"
+msgstr "Modo"
+
+#: admin/assets/js/batch.js:455
+#: admin/assets/js/batch.js:540
+#: admin/assets/js/history.js:190
+#: admin/assets/js/history.js:358
+msgid "Status"
+msgstr "Estado"
+
+#: admin/assets/js/batch.js:455
+msgid "Progress"
+msgstr "Progreso"
+
+#: admin/assets/js/batch.js:455
+msgid "Items"
+msgstr "Elementos"
+
+#. translators: %s: time.
+#: admin/assets/js/batch.js:494
+#, js-format
+msgid "Waiting for rate limit until %s"
+msgstr "En espera por el límite de frecuencia hasta %s"
+
+#. translators: %d: attempts.
+#: admin/assets/js/batch.js:495
+#, js-format
+msgid "Attempts: %d"
+msgstr "Intentos: %d"
+
+#: admin/assets/js/batch.js:503
+msgid "View"
+msgstr "Ver"
+
+#: admin/assets/js/batch.js:504
+#: admin/assets/js/history.js:294
+msgid "Open in studio"
+msgstr "Abrir en el estudio"
+
+#: admin/assets/js/batch.js:512
+#: admin/assets/js/batch.js:588
+#: admin/assets/js/studio.js:493
+msgid "Retry"
+msgstr "Reintentar"
+
+#. translators: %d: batch id.
+#: admin/assets/js/batch.js:525
+#: admin/assets/js/history.js:314
+#, js-format
+msgid "Batch #%d"
+msgstr "Lote #%d"
+
+#: admin/assets/js/batch.js:526
+#: admin/assets/js/common.js:238
+#: admin/assets/js/common.js:304
+msgid "Close"
+msgstr "Cerrar"
+
+#: admin/assets/js/batch.js:533
+msgid "Cancelling: pending items were cancelled locally (not billed). A request already sent to BytePlus cannot be stopped; its result will still be saved."
+msgstr "Cancelando: los elementos pendientes se han cancelado localmente (no se facturan). Una solicitud ya enviada a BytePlus no se puede detener; su resultado se guardará igualmente."
+
+#: admin/assets/js/batch.js:540
+#: admin/assets/js/history.js:118
+#: admin/assets/js/history.js:186
+#: admin/assets/js/history.js:356
+msgid "Product"
+msgstr "Producto"
+
+#: admin/assets/js/batch.js:540
+#: admin/assets/js/history.js:171
+msgid "Results"
+msgstr "Resultados"
+
+#: admin/assets/js/batch.js:540
+#: admin/assets/js/common.js:388
+msgid "Error"
+msgstr "Error"
+
+#: admin/assets/js/batch.js:550
+msgid "Cancel this batch?"
+msgstr "¿Cancelar este lote?"
+
+#: admin/assets/js/batch.js:551
+msgid "Pending items will be cancelled locally and never sent to BytePlus. If an item is being processed right now, its request has already been sent and cannot be cancelled; its result will still be saved."
+msgstr "Los elementos pendientes se cancelarán localmente y nunca se enviarán a BytePlus. Si ahora mismo se está procesando un elemento, su solicitud ya se ha enviado y no se puede cancelar; su resultado se guardará igualmente."
+
+#: admin/assets/js/batch.js:552
+msgid "Cancel batch"
+msgstr "Cancelar lote"
+
+#: admin/assets/js/batch.js:562
+msgid "Pending items cancelled. One request already sent to BytePlus will finish first."
+msgstr "Elementos pendientes cancelados. Primero terminará una solicitud ya enviada a BytePlus."
+
+#: admin/assets/js/batch.js:563
+msgid "Batch cancelled."
+msgstr "Lote cancelado."
+
+#: admin/assets/js/batch.js:586
+msgid "Retry manually?"
+msgstr "¿Reintentar manualmente?"
+
+#: admin/assets/js/batch.js:587
+msgid "Failed, interrupted or cancelled items will be sent to BytePlus again. Interrupted items may already have been billed: check their results first to avoid paying twice."
+msgstr "Los elementos fallidos, interrumpidos o cancelados se enviarán de nuevo a BytePlus. Es posible que los elementos interrumpidos ya se hayan facturado: revisa primero sus resultados para no pagar dos veces."
+
+#. translators: %d: items.
+#: admin/assets/js/batch.js:596
+#, js-format
+msgid "%d item(s) queued again."
+msgstr "%d elemento(s) en cola de nuevo."
+
+#: admin/assets/js/batch.js:617
+msgid "Background processing check:"
+msgstr "Comprobación del procesamiento en segundo plano:"
+
+#: admin/assets/js/batch.js:618
+msgid "Action Scheduler is not available."
+msgstr "Action Scheduler no está disponible."
+
+#. translators: %d: overdue tasks.
+#: admin/assets/js/batch.js:619
+#, js-format
+msgid "%d scheduled task(s) are overdue: WP-Cron or Action Scheduler may not be running on this site."
+msgstr "%d tarea(s) programada(s) con retraso: puede que WP-Cron o Action Scheduler no se estén ejecutando en este sitio."
+
+#: admin/assets/js/batch.js:620
+msgid "WP-Cron is disabled (DISABLE_WP_CRON); make sure a server cron job calls wp-cron.php every minute."
+msgstr "WP-Cron está desactivado (DISABLE_WP_CRON); asegúrate de que una tarea cron del servidor llame a wp-cron.php cada minuto."
+
+#: admin/assets/js/common.js:277
+msgid "Confirm"
+msgstr "Confirmar"
+
+#: admin/assets/js/common.js:295
+msgid "Image preview"
+msgstr "Vista previa de la imagen"
+
+#: admin/assets/js/common.js:303
+msgid "Open original"
+msgstr "Abrir original"
+
+#: admin/assets/js/common.js:349
+#: admin/assets/js/common.js:354
+msgid "Unknown error."
+msgstr "Error desconocido."
+
+#: admin/assets/js/common.js:352
+msgid "Network error: the connection to your site was interrupted."
+msgstr "Error de red: se ha interrumpido la conexión con tu sitio."
+
+#: admin/assets/js/common.js:370
+msgid "Error:"
+msgstr "Error:"
+
+#: admin/assets/js/common.js:372
+#: admin/assets/js/settings.js:31
+msgid "Technical details"
+msgstr "Detalles técnicos"
+
+#: admin/assets/js/common.js:384
+msgid "Pending"
+msgstr "Pendiente"
+
+#: admin/assets/js/common.js:385
+msgid "Queued"
+msgstr "En cola"
+
+#: admin/assets/js/common.js:386
+msgid "Processing"
+msgstr "Procesando"
+
+#: admin/assets/js/common.js:387
+msgid "Completed"
+msgstr "Completado"
+
+#: admin/assets/js/common.js:389
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#: admin/assets/js/common.js:390
+msgid "Cancelling"
+msgstr "Cancelando"
+
+#: admin/assets/js/common.js:391
+msgid "Interrupted"
+msgstr "Interrumpido"
+
+#: admin/assets/js/common.js:392
+msgid "Paused"
+msgstr "En pausa"
+
+#: admin/assets/js/common.js:393
+#: admin/assets/js/history.js:95
+msgid "Usable"
+msgstr "Aprovechable"
+
+#: admin/assets/js/common.js:394
+msgid "Needs review"
+msgstr "Necesita revisión"
+
+#: admin/assets/js/common.js:395
+#: admin/assets/js/history.js:97
+msgid "Discarded"
+msgstr "Descartado"
+
+#. translators: %s: estimated cost.
+#: admin/assets/js/common.js:458
+#, js-format
+msgid "≈ %s (local estimate, not billed amount)"
+msgstr "≈ %s (estimación local, no es el importe facturado)"
+
+#: admin/assets/js/common.js:460
+msgid "Set a price per image in Settings to see cost estimates."
+msgstr "Define un precio por imagen en Configuración para ver las estimaciones de coste."
+
+#: admin/assets/js/common.js:504
+msgid "Setup required"
+msgstr "Configuración necesaria"
+
+#: admin/assets/js/common.js:505
+msgid "Connect your BytePlus account to start creating"
+msgstr "Conecta tu cuenta de BytePlus para empezar a crear"
+
+#: admin/assets/js/common.js:506
+msgid "Seedream Studio uses your own BytePlus ModelArk API key. Images are generated and billed by BytePlus; the plugin itself is free."
+msgstr "Seedream Studio usa tu propia clave API de BytePlus ModelArk. BytePlus genera y factura las imágenes; el plugin en sí es gratuito."
+
+#: admin/assets/js/common.js:510
+msgid "Open the BytePlus console and activate Seedream 5.5 in ModelArk."
+msgstr "Abre la consola de BytePlus y activa Seedream 5.5 en ModelArk."
+
+#: admin/assets/js/common.js:511
+msgid "Create an API key in ModelArk → API Key Management."
+msgstr "Crea una clave API en ModelArk → API Key Management."
+
+#: admin/assets/js/common.js:512
+msgid "Paste it in Seedream Studio → Settings and click “Test connection”."
+msgstr "Pégala en Seedream Studio → Configuración y haz clic en «Probar conexión»."
+
+#: admin/assets/js/common.js:518
+msgid "Go to Settings"
+msgstr "Ir a Configuración"
+
+#: admin/assets/js/common.js:519
+msgid "Ask a site administrator to configure the API key."
+msgstr "Pide a un administrador del sitio que configure la clave API."
+
+#: admin/assets/js/common.js:520
+msgid "BytePlus console"
+msgstr "Consola de BytePlus"
+
+#: admin/assets/js/history.js:71
+msgid "BytePlus"
+msgstr "BytePlus"
+
+#: admin/assets/js/history.js:72
+msgid "Local"
+msgstr "Local"
+
+#: admin/assets/js/history.js:73
+msgid "Estimate"
+msgstr "Estimación"
+
+#: admin/assets/js/history.js:79
+msgid "Products processed"
+msgstr "Productos procesados"
+
+#: admin/assets/js/history.js:80
+msgid "API requests"
+msgstr "Solicitudes a la API"
+
+#. translators: 1: ok, 2: failed.
+#: admin/assets/js/history.js:80
+#, js-format
+msgid "%1$s successful · %2$s failed"
+msgstr "%1$s correctas · %2$s fallidas"
+
+#: admin/assets/js/history.js:81
+msgid "Images generated"
+msgstr "Imágenes generadas"
+
+#: admin/assets/js/history.js:81
+msgid "usage.generated_images reported by the API"
+msgstr "usage.generated_images informado por la API"
+
+#: admin/assets/js/history.js:82
+msgid "Images saved"
+msgstr "Imágenes guardadas"
+
+#. translators: %s: transparent images.
+#: admin/assets/js/history.js:82
+#, js-format
+msgid "%s with alpha channel"
+msgstr "%s con canal alfa"
+
+#: admin/assets/js/history.js:83
+msgid "Layers generated"
+msgstr "Capas generadas"
+
+#: admin/assets/js/history.js:84
+msgid "Processing time"
+msgstr "Tiempo de procesamiento"
+
+#. translators: %d: interrupted jobs.
+#: admin/assets/js/history.js:84
+#, js-format
+msgid "%d interrupted (uncertain result)"
+msgstr "%d interrumpidas (resultado incierto)"
+
+#: admin/assets/js/history.js:85
+msgid "Reported usage"
+msgstr "Uso informado"
+
+#: admin/assets/js/history.js:85
+msgid "output tokens reported by BytePlus"
+msgstr "tokens de salida informados por BytePlus"
+
+#: admin/assets/js/history.js:88
+msgid "Estimated cost"
+msgstr "Coste estimado"
+
+#. translators: %s: cost.
+#: admin/assets/js/history.js:91
+#, js-format
+msgid "%s per usable image"
+msgstr "%s por imagen aprovechable"
+
+#: admin/assets/js/history.js:91
+msgid "Mark results as usable to see cost per usable image"
+msgstr "Marca resultados como aprovechables para ver el coste por imagen aprovechable"
+
+#: admin/assets/js/history.js:92
+msgid "Configure the price per image in Settings"
+msgstr "Configura el precio por imagen en Configuración"
+
+#: admin/assets/js/history.js:96
+msgid "Pending review"
+msgstr "Pendiente de revisión"
+
+#. translators: %s: count.
+#: admin/assets/js/history.js:96
+#, js-format
+msgid "%s marked “needs review”"
+msgstr "%s marcadas como «necesita revisión»"
+
+#: admin/assets/js/history.js:104
+msgid "How to read these numbers:"
+msgstr "Cómo interpretar estas cifras:"
+
+#: admin/assets/js/history.js:105
+msgid "“BytePlus” values come from the usage block of each API response. “Estimate” uses the price per image you configured and is not a billed amount. Real billing and your remaining balance are only available in the BytePlus Billing Center; the API does not expose them."
+msgstr "Los valores de «BytePlus» proceden del bloque usage de cada respuesta de la API. «Estimación» usa el precio por imagen que has configurado y no es un importe facturado. La facturación real y tu saldo restante solo están disponibles en el Billing Center de BytePlus; la API no los expone."
+
+#: admin/assets/js/history.js:107
+msgid "Open BytePlus console"
+msgstr "Abrir la consola de BytePlus"
+
+#: admin/assets/js/history.js:122
+#: admin/assets/js/history.js:138
+msgid "All products"
+msgstr "Todos los productos"
+
+#: admin/assets/js/history.js:128
+msgid "Find product…"
+msgstr "Buscar producto…"
+
+#: admin/assets/js/history.js:129
+msgid "Find product"
+msgstr "Buscar producto"
+
+#: admin/assets/js/history.js:145
+msgid "All modes"
+msgstr "Todos los modos"
+
+#: admin/assets/js/history.js:155
+msgid "Any review status"
+msgstr "Cualquier estado de revisión"
+
+#: admin/assets/js/history.js:155
+#: admin/assets/js/history.js:287
+msgid "Not reviewed"
+msgstr "Sin revisar"
+
+#: admin/assets/js/history.js:159
+msgid "Any job status"
+msgstr "Cualquier estado de tarea"
+
+#: admin/assets/js/history.js:172
+msgid "Jobs log"
+msgstr "Registro de tareas"
+
+#: admin/assets/js/history.js:180
+msgid "Export CSV"
+msgstr "Exportar CSV"
+
+#: admin/assets/js/history.js:185
+msgid "Search product"
+msgstr "Buscar producto"
+
+#: admin/assets/js/history.js:188
+msgid "From"
+msgstr "Desde"
+
+#: admin/assets/js/history.js:189
+msgid "To"
+msgstr "Hasta"
+
+#: admin/assets/js/history.js:195
+msgid "Marketing assets only"
+msgstr "Solo recursos de marketing"
+
+#: admin/assets/js/history.js:236
+msgid "Previous"
+msgstr "Anterior"
+
+#. translators: 1: page, 2: pages.
+#: admin/assets/js/history.js:240
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr "Página %1$d de %2$d"
+
+#: admin/assets/js/history.js:241
+msgid "Next"
+msgstr "Siguiente"
+
+#: admin/assets/js/history.js:251
+msgid "No results yet"
+msgstr "Aún no hay resultados"
+
+#: admin/assets/js/history.js:251
+msgid "Generated images will appear here with their review status."
+msgstr "Las imágenes generadas aparecerán aquí con su estado de revisión."
+
+#: admin/assets/js/history.js:251
+msgid "Open Creative Studio"
+msgstr "Abrir Estudio creativo"
+
+#: admin/assets/js/history.js:257
+#: admin/assets/js/studio.js:590
+msgid "Review status"
+msgstr "Estado de revisión"
+
+#: admin/assets/js/history.js:274
+#: admin/assets/js/studio.js:458
+msgid "View full size"
+msgstr "Ver a tamaño completo"
+
+#: admin/assets/js/history.js:283
+msgid "Main image"
+msgstr "Imagen principal"
+
+#: admin/assets/js/history.js:284
+#: admin/assets/js/studio.js:297
+#: admin/assets/js/studio.js:1403
+msgid "Gallery"
+msgstr "Galería"
+
+#: admin/assets/js/history.js:285
+msgid "Marketing"
+msgstr "Marketing"
+
+#: admin/assets/js/history.js:293
+#: admin/assets/js/studio.js:603
+msgid "Download"
+msgstr "Descargar"
+
+#: admin/assets/js/history.js:305
+msgid "No jobs found"
+msgstr "No se han encontrado tareas"
+
+#: admin/assets/js/history.js:305
+msgid "Every request sent to BytePlus is logged here."
+msgstr "Aquí se registra cada solicitud enviada a BytePlus."
+
+#: admin/assets/js/history.js:325
+#: admin/assets/js/studio.js:493
+msgid "Retry download"
+msgstr "Reintentar descarga"
+
+#: admin/assets/js/history.js:328
+msgid "Download retried."
+msgstr "Descarga reintentada."
+
+#: admin/assets/js/history.js:336
+msgid "Open layers"
+msgstr "Abrir capas"
+
+#: admin/assets/js/history.js:355
+msgid "Job"
+msgstr "Tarea"
+
+#: admin/assets/js/history.js:359
+msgid "Generated / saved"
+msgstr "Generadas / guardadas"
+
+#: admin/assets/js/history.js:360
+msgid "Tokens (reported)"
+msgstr "Tokens (informados)"
+
+#: admin/assets/js/history.js:361
+msgid "Est. cost"
+msgstr "Coste est."
+
+#: admin/assets/js/history.js:362
+msgid "Time"
+msgstr "Tiempo"
+
+#: admin/assets/js/settings.js:18
+msgid "Contacting BytePlus…"
+msgstr "Contactando con BytePlus…"
+
+#: admin/assets/js/settings.js:27
+msgid "Connected."
+msgstr "Conectado."
+
+#: admin/assets/js/settings.js:27
+msgid "Connection failed."
+msgstr "Error de conexión."
+
+#: admin/assets/js/settings.js:30
+msgid "Model:"
+msgstr "Modelo:"
+
+#: admin/assets/js/studio.js:178
+msgid "Choose a product to start"
+msgstr "Elige un producto para empezar"
+
+#: admin/assets/js/studio.js:178
+msgid "Select a WooCommerce product on the left. Its photos are used as references for every generation, and the results are saved to the media library linked to the product."
+msgstr "Selecciona un producto de WooCommerce a la izquierda. Sus fotos se usan como referencia en cada generación y los resultados se guardan en la biblioteca multimedia vinculados al producto."
+
+#: admin/assets/js/studio.js:185
+msgid "Wait until the current generation finishes."
+msgstr "Espera a que termine la generación actual."
+
+#: admin/assets/js/studio.js:188
+msgid "Loading product…"
+msgstr "Cargando producto…"
+
+#: admin/assets/js/studio.js:234
+msgid "Generation modes"
+msgstr "Modos de generación"
+
+#: admin/assets/js/studio.js:252
+#: admin/assets/js/studio.js:269
+msgid "Reference image"
+msgstr "Imagen de referencia"
+
+#: admin/assets/js/studio.js:266
+msgid "Restore original"
+msgstr "Restaurar original"
+
+#: admin/assets/js/studio.js:267
+msgid "Edit product"
+msgstr "Editar producto"
+
+#: admin/assets/js/studio.js:289
+msgid "Original"
+msgstr "Original"
+
+#: admin/assets/js/studio.js:292
+#: admin/assets/js/studio.js:1402
+msgid "Main"
+msgstr "Principal"
+
+#: admin/assets/js/studio.js:295
+msgid "Generated"
+msgstr "Generada"
+
+#: admin/assets/js/studio.js:300
+msgid "This product has no images. Add a main image to the product, or use the Free prompt / Transparent modes without a reference."
+msgstr "Este producto no tiene imágenes. Añade una imagen principal al producto o usa los modos Prompt libre / Transparente sin referencia."
+
+#: admin/assets/js/studio.js:336
+msgid "Restore original images?"
+msgstr "¿Restaurar las imágenes originales?"
+
+#: admin/assets/js/studio.js:337
+msgid "The product main image and gallery will be restored to how they were before Seedream Studio changed them. Generated images stay in the media library."
+msgstr "La imagen principal y la galería del producto volverán a estar como antes de que Seedream Studio las cambiara. Las imágenes generadas permanecen en la biblioteca multimedia."
+
+#: admin/assets/js/studio.js:338
+msgid "Restore"
+msgstr "Restaurar"
+
+#: admin/assets/js/studio.js:345
+msgid "Original images restored."
+msgstr "Imágenes originales restauradas."
+
+#: admin/assets/js/studio.js:415
+msgid "Preview background"
+msgstr "Fondo de la vista previa"
+
+#: admin/assets/js/studio.js:417
+msgid "Grid"
+msgstr "Cuadrícula"
+
+#: admin/assets/js/studio.js:418
+msgid "White"
+msgstr "Blanco"
+
+#: admin/assets/js/studio.js:419
+msgid "Black"
+msgstr "Negro"
+
+#: admin/assets/js/studio.js:420
+msgid "Color"
+msgstr "Color"
+
+#: admin/assets/js/studio.js:441
+msgid "Custom background color"
+msgstr "Color de fondo personalizado"
+
+#: admin/assets/js/studio.js:450
+msgid "Side by side"
+msgstr "Lado a lado"
+
+#: admin/assets/js/studio.js:450
+#: admin/assets/js/studio.js:536
+msgid "Before / after"
+msgstr "Antes / después"
+
+#: admin/assets/js/studio.js:474
+msgid "Decomposing into layers…"
+msgstr "Separando en capas…"
+
+#. translators: %s: model name.
+#: admin/assets/js/studio.js:474
+#, js-format
+msgid "Generating with %s…"
+msgstr "Generando con %s…"
+
+#: admin/assets/js/studio.js:476
+msgid "Results are saved automatically, even if you close this tab."
+msgstr "Los resultados se guardan automáticamente, aunque cierres esta pestaña."
+
+#: admin/assets/js/studio.js:486
+#: admin/assets/js/studio.js:1292
+msgid "The generation failed."
+msgstr "La generación ha fallado."
+
+#: admin/assets/js/studio.js:488
+msgid "The result is uncertain: check History before retrying to avoid paying twice."
+msgstr "El resultado es incierto: revisa el Historial antes de reintentarlo para no pagar dos veces."
+
+#: admin/assets/js/studio.js:493
+msgid "Dismiss"
+msgstr "Cerrar"
+
+#: admin/assets/js/studio.js:505
+msgid "Your result will appear here"
+msgstr "Tu resultado aparecerá aquí"
+
+#: admin/assets/js/studio.js:505
+msgid "Pick a mode, review the prompt and click Generate."
+msgstr "Elige un modo, revisa el prompt y haz clic en Generar."
+
+#: admin/assets/js/studio.js:511
+msgid "No reference image selected"
+msgstr "No hay ninguna imagen de referencia seleccionada"
+
+#: admin/assets/js/studio.js:520
+msgid "Before"
+msgstr "Antes"
+
+#: admin/assets/js/studio.js:521
+msgid "After"
+msgstr "Después"
+
+#: admin/assets/js/studio.js:529
+msgid "Before / after position"
+msgstr "Posición del comparador antes / después"
+
+#: admin/assets/js/studio.js:548
+msgid "Reference"
+msgstr "Referencia"
+
+#: admin/assets/js/studio.js:548
+msgid "Generated version"
+msgstr "Versión generada"
+
+#: admin/assets/js/studio.js:558
+msgid "Result"
+msgstr "Resultado"
+
+#: admin/assets/js/studio.js:559
+msgid "Alpha channel"
+msgstr "Canal alfa"
+
+#. translators: 1: current request, 2: total requests.
+#: admin/assets/js/studio.js:574
+#, js-format
+msgid "Request %1$d of %2$d"
+msgstr "Solicitud %1$d de %2$d"
+
+#. translators: %d: seconds.
+#: admin/assets/js/studio.js:576
+#, js-format
+msgid "%d s elapsed"
+msgstr "%d s transcurridos"
+
+#: admin/assets/js/studio.js:604
+msgid "Full size"
+msgstr "Tamaño completo"
+
+#: admin/assets/js/studio.js:605
+msgid "Edit this image"
+msgstr "Editar esta imagen"
+
+#: admin/assets/js/studio.js:606
+msgid "Marketing asset ✓"
+msgstr "Recurso de marketing ✓"
+
+#: admin/assets/js/studio.js:606
+msgid "Save as marketing asset"
+msgstr "Guardar como recurso de marketing"
+
+#: admin/assets/js/studio.js:608
+msgid "Main image ✓"
+msgstr "Imagen principal ✓"
+
+#: admin/assets/js/studio.js:608
+#: admin/assets/js/studio.js:659
+msgid "Set as main image"
+msgstr "Establecer como imagen principal"
+
+#: admin/assets/js/studio.js:609
+msgid "Remove from gallery"
+msgstr "Quitar de la galería"
+
+#: admin/assets/js/studio.js:609
+msgid "Add to gallery"
+msgstr "Añadir a la galería"
+
+#: admin/assets/js/studio.js:612
+#: admin/assets/js/studio.js:674
+msgid "Delete"
+msgstr "Eliminar"
+
+#: admin/assets/js/studio.js:614
+msgid "Review every result before using it: the model is asked to keep the product unchanged, but exact fidelity is not guaranteed."
+msgstr "Revisa cada resultado antes de usarlo: se pide al modelo que mantenga el producto sin cambios, pero no se garantiza una fidelidad exacta."
+
+#: admin/assets/js/studio.js:628
+msgid "This version is now the reference for the next edit."
+msgstr "Esta versión es ahora la referencia para la siguiente edición."
+
+#: admin/assets/js/studio.js:652
+msgid "Removed from marketing assets."
+msgstr "Quitado de los recursos de marketing."
+
+#: admin/assets/js/studio.js:652
+msgid "Saved as marketing asset."
+msgstr "Guardado como recurso de marketing."
+
+#: admin/assets/js/studio.js:657
+msgid "Set as main product image?"
+msgstr "¿Establecer como imagen principal del producto?"
+
+#: admin/assets/js/studio.js:658
+msgid "The current main image is remembered, so you can restore the original at any time. Nothing is deleted."
+msgstr "Se guarda la imagen principal actual, así que puedes restaurar el original en cualquier momento. No se elimina nada."
+
+#: admin/assets/js/studio.js:662
+msgid "Main product image updated."
+msgstr "Imagen principal del producto actualizada."
+
+#: admin/assets/js/studio.js:667
+msgid "Removed from the product gallery."
+msgstr "Quitada de la galería del producto."
+
+#: admin/assets/js/studio.js:667
+msgid "Added to the product gallery."
+msgstr "Añadida a la galería del producto."
+
+#: admin/assets/js/studio.js:672
+msgid "Delete this generated image?"
+msgstr "¿Eliminar esta imagen generada?"
+
+#: admin/assets/js/studio.js:673
+msgid "The image file is permanently deleted from the media library. Original product photos are never affected."
+msgstr "El archivo de imagen se elimina permanentemente de la biblioteca multimedia. Las fotos originales del producto nunca se ven afectadas."
+
+#: admin/assets/js/studio.js:682
+msgid "Image deleted."
+msgstr "Imagen eliminada."
+
+#: admin/assets/js/studio.js:707
+msgid "Layer reconstruction"
+msgstr "Reconstrucción de capas"
+
+#. translators: %s: layer name.
+#: admin/assets/js/studio.js:722
+#, js-format
+msgid "Show layer %s"
+msgstr "Mostrar la capa %s"
+
+#: admin/assets/js/studio.js:722
+#: admin/assets/js/studio.js:732
+msgid "Base image"
+msgstr "Imagen base"
+
+#: admin/assets/js/studio.js:732
+msgid "Layer"
+msgstr "Capa"
+
+#. translators: %d: number of layers.
+#: admin/assets/js/studio.js:749
+#, js-format
+msgid "Layer decomposition · %d layer"
+msgid_plural "Layer decomposition · %d layers"
+msgstr[0] "Separación en capas · %d capa"
+msgstr[1] "Separación en capas · %d capas"
+
+#: admin/assets/js/studio.js:753
+msgid "Download ZIP (PNG + JSON)"
+msgstr "Descargar ZIP (PNG + JSON)"
+
+#: admin/assets/js/studio.js:754
+msgid "Download composition"
+msgstr "Descargar composición"
+
+#: admin/assets/js/studio.js:761
+msgid "Toggle layers to rebuild the composition with the real coordinates (bounding_box) and order (z_index) returned by the API."
+msgstr "Activa o desactiva capas para reconstruir la composición con las coordenadas reales (bounding_box) y el orden (z_index) devueltos por la API."
+
+#: admin/assets/js/studio.js:811
+msgid "Some layers could not be loaded for the preview."
+msgstr "Algunas capas no se han podido cargar en la vista previa."
+
+#: admin/assets/js/studio.js:830
+msgid "The browser blocked exporting the composition (images served from another domain). Use the ZIP download instead."
+msgstr "El navegador ha bloqueado la exportación de la composición (imágenes servidas desde otro dominio). Usa la descarga ZIP en su lugar."
+
+#: admin/assets/js/studio.js:860
+msgid "Optional: describe which elements to separate. Leave empty to separate all main elements."
+msgstr "Opcional: describe qué elementos separar. Déjalo vacío para separar todos los elementos principales."
+
+#: admin/assets/js/studio.js:860
+msgid "Describe the image you want…"
+msgstr "Describe la imagen que quieres…"
+
+#: admin/assets/js/studio.js:875
+msgid "Scenes"
+msgstr "Escenas"
+
+#: admin/assets/js/studio.js:888
+msgid "Consecutive editing: each edit uses the selected version as reference. After every edit the new result becomes the reference automatically, so you can chain changes. Pick any version below to branch from it."
+msgstr "Edición consecutiva: cada edición usa la versión seleccionada como referencia. Después de cada edición, el nuevo resultado pasa a ser la referencia automáticamente, así que puedes encadenar cambios. Elige cualquier versión de abajo para crear una rama a partir de ella."
+
+#: admin/assets/js/studio.js:891
+msgid "Quick edits"
+msgstr "Ediciones rápidas"
+
+#: admin/assets/js/studio.js:915
+msgid "Use the selected reference image"
+msgstr "Usar la imagen de referencia seleccionada"
+
+#: admin/assets/js/studio.js:919
+msgid "Native RGBA output: the request uses background “transparent” and PNG format, and the saved file is checked for a real alpha channel. Preview it on grid, white, black or a custom color."
+msgstr "Salida RGBA nativa: la solicitud usa background «transparent» y formato PNG, y se comprueba que el archivo guardado tenga un canal alfa real. Previsualízalo sobre cuadrícula, blanco, negro o un color personalizado."
+
+#: admin/assets/js/studio.js:934
+msgid "SPECIAL OFFER"
+msgstr "OFERTA ESPECIAL"
+
+#: admin/assets/js/studio.js:935
+msgid "Free shipping this week"
+msgstr "Envío gratuito esta semana"
+
+#: admin/assets/js/studio.js:936
+msgid "SHOP NOW"
+msgstr "VER PRODUCTO"
+
+#: admin/assets/js/studio.js:964
+msgid "Additional instructions"
+msgstr "Instrucciones adicionales"
+
+#: admin/assets/js/studio.js:970
+msgid "Rebuild prompt from fields"
+msgstr "Reconstruir el prompt a partir de los campos"
+
+#: admin/assets/js/studio.js:973
+msgid "The text is rendered by the AI inside the image; check spelling before publishing."
+msgstr "La IA renderiza el texto dentro de la imagen; revisa la ortografía antes de publicar."
+
+#: admin/assets/js/studio.js:981
+msgid "Decomposition instructions"
+msgstr "Instrucciones de separación"
+
+#: admin/assets/js/studio.js:981
+msgid "Prompt"
+msgstr "Prompt"
+
+#: admin/assets/js/studio.js:983
+msgid "Every default prompt is editable. Prompts and the reference image are sent to BytePlus."
+msgstr "Todos los prompts predeterminados se pueden editar. Los prompts y la imagen de referencia se envían a BytePlus."
+
+#: admin/assets/js/studio.js:1019
+msgid "Max images (base + layers)"
+msgstr "Máx. de imágenes (base + capas)"
+
+#. translators: %d: maximum images allowed in settings.
+#: admin/assets/js/studio.js:1025
+#, js-format
+msgid "Conservative default. Settings allow up to %d. BytePlus reserves rate limit for this number."
+msgstr "Valor predeterminado conservador. La configuración permite hasta %d. BytePlus reserva límite de frecuencia para este número."
+
+#: admin/assets/js/studio.js:1030
+msgid "Auto (from input)"
+msgstr "Automático (según la entrada)"
+
+#: admin/assets/js/studio.js:1031
+msgid "Base image format"
+msgstr "Formato de la imagen base"
+
+#: admin/assets/js/studio.js:1031
+msgid "Layers are always transparent PNG."
+msgstr "Las capas siempre son PNG transparente."
+
+#: admin/assets/js/studio.js:1034
+msgid "Recognize text layers (rich-text OCR)"
+msgstr "Reconocer capas de texto (OCR de texto enriquecido)"
+
+#: admin/assets/js/studio.js:1059
+msgid "Opaque"
+msgstr "Opaco"
+
+#: admin/assets/js/studio.js:1060
+msgid "Background"
+msgstr "Fondo"
+
+#: admin/assets/js/studio.js:1065
+msgid "Images"
+msgstr "Imágenes"
+
+#: admin/assets/js/studio.js:1070
+msgid "One request per image."
+msgstr "Una solicitud por imagen."
+
+#: admin/assets/js/studio.js:1087
+msgid "Apply edit"
+msgstr "Aplicar edición"
+
+#: admin/assets/js/studio.js:1089
+msgid "Create transparent PNG"
+msgstr "Crear PNG transparente"
+
+#: admin/assets/js/studio.js:1091
+msgid "Decompose into layers"
+msgstr "Separar en capas"
+
+#: admin/assets/js/studio.js:1093
+msgid "Create ad creative"
+msgstr "Crear creatividad publicitaria"
+
+#: admin/assets/js/studio.js:1095
+msgid "Generate"
+msgstr "Generar"
+
+#. translators: 1: requests, 2: images.
+#: admin/assets/js/studio.js:1117
+#, js-format
+msgid "%1$d request(s) · up to %2$d image(s)"
+msgstr "%1$d solicitud(es) · hasta %2$d imagen(es)"
+
+#: admin/assets/js/studio.js:1131
+msgid "Select a reference image first."
+msgstr "Selecciona primero una imagen de referencia."
+
+#: admin/assets/js/studio.js:1133
+msgid "Working…"
+msgstr "Procesando…"
+
+#: admin/assets/js/studio.js:1187
+msgid "Generate many layers?"
+msgstr "¿Generar muchas capas?"
+
+#. translators: 1: images, 2: estimate text.
+#: admin/assets/js/studio.js:1188
+#, js-format
+msgid "You are requesting up to %1$d images (base + layers). Each generated layer may be billed by BytePlus and counts against your images-per-minute limit. %2$s"
+msgstr "Vas a solicitar hasta %1$d imágenes (base + capas). BytePlus puede facturar cada capa generada, y cada una cuenta para tu límite de imágenes por minuto. %2$s"
+
+#: admin/assets/js/studio.js:1189
+msgid "Continue"
+msgstr "Continuar"
+
+#: admin/assets/js/studio.js:1285
+msgid "The job is still running. Check the History page in a few minutes."
+msgstr "La tarea sigue en curso. Revisa la página Historial dentro de unos minutos."
+
+#: admin/assets/js/studio.js:1315
+msgid "Layers saved to the media library."
+msgstr "Capas guardadas en la biblioteca multimedia."
+
+#: admin/assets/js/studio.js:1316
+msgid "Image generated and saved to the media library."
+msgstr "Imagen generada y guardada en la biblioteca multimedia."
+
+#: admin/assets/js/studio.js:1364
+#: admin/assets/js/studio.js:1415
+msgid "Version history"
+msgstr "Historial de versiones"
+
+#: admin/assets/js/studio.js:1365
+msgid "Generated versions of this product will appear here. Click one to view it, compare it or keep editing from it."
+msgstr "Las versiones generadas de este producto aparecerán aquí. Haz clic en una para verla, compararla o seguir editando a partir de ella."
+
+#: admin/assets/js/studio.js:1382
+msgid "REF"
+msgstr "REF"
+
+#: admin/assets/js/studio.js:1416
+msgid "Arrows show consecutive edits. Double-click a version to continue editing from it."
+msgstr "Las flechas indican ediciones consecutivas. Haz doble clic en una versión para seguir editando a partir de ella."
+
+#: includes/class-generation-manager.php:510
+msgid "The images were generated but could not be saved. Use “Retry download” (available for 24 hours) to save them without a new request."
+msgstr "Las imágenes se generaron pero no se pudieron guardar. Usa «Reintentar descarga» (disponible durante 24 horas) para guardarlas sin una nueva solicitud."
+
+#: includes/class-generation-manager.php:731
+msgid "Unexpected error while saving the image."
+msgstr "Error inesperado al guardar la imagen."
+
+#: admin/assets/js/studio.js:491
+msgid "The image was generated by BytePlus but not saved. Retry the download: it does not send a new request."
+msgstr "BytePlus generó la imagen, pero no se guardó. Reintenta la descarga: no envía una nueva solicitud."

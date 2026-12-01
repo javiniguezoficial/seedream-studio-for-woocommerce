@@ -1,0 +1,21 @@
+# Dependencies & build output
+/vendor/
+/node_modules/
+/dist/
+/build/
+
+# Local environment, credentials and caches
+.env
+.env.*
+*.local
+tests/docker/.env.local
+.phpunit.result.cache
+.phpcs-cache
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
