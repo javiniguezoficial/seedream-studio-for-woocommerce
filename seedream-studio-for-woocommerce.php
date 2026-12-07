@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Seedream Studio for WooCommerce
  * Description:       Generate product photos, lifestyle scenes, transparent PNGs, layer decompositions and ad creatives for your WooCommerce products with the official BytePlus ModelArk Seedream 5.5 API (bring your own API key). Unofficial, not affiliated with BytePlus.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.5
  * Tested up to:      7.1
  * Requires PHP:      8.1
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SEEDREAM_STUDIO_VERSION', '1.0.1' );
+define( 'SEEDREAM_STUDIO_VERSION', '1.0.2' );
 define( 'SEEDREAM_STUDIO_DB_VERSION', '1' );
 define( 'SEEDREAM_STUDIO_FILE', __FILE__ );
 define( 'SEEDREAM_STUDIO_DIR', plugin_dir_path( __FILE__ ) );

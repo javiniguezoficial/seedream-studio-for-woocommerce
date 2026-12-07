@@ -222,7 +222,7 @@ class Rest_Controller {
 			'saved_images'         => (int) $job['saved_images'],
 			'usage_reported'       => (bool) $job['usage_reported'],
 			'output_tokens'        => (int) $job['output_tokens'],
-			'estimated_cost'       => (float) $job['estimated_cost'],
+			'estimated_cost'       => (float) ( $this->plugin->settings->estimated_job_cost( $job ) ?? 0 ),
 			'error_code'           => (string) $job['error_code'],
 			'error_message'        => (string) $job['error_message'],
 			'attempts'             => (int) $job['attempts'],

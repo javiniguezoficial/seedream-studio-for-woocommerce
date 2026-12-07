@@ -80,7 +80,7 @@ class History {
 		$r = $this->results->stats( $result_filters );
 
 		$price       = $this->settings->cost_per_image();
-		$estimated   = (float) $j['estimated_cost'];
+		$estimated   = (float) $j['estimated_cost'] + ( null !== $price ? (int) $j['unpriced_images'] * $price : 0.0 );
 		$approved    = (int) $r['approved'];
 		$cost_per_ok = ( null !== $price && $approved > 0 ) ? round( $estimated / $approved, 4 ) : null;
 
@@ -179,6 +179,7 @@ class History {
 			foreach ( $chunk['items'] as $job ) {
 				$product = wc_get_product( (int) $job['product_id'] );
 				$rows    = $this->results->for_job( (int) $job['id'] );
+				$cost    = $this->settings->estimated_job_cost( $job );
 				fputcsv(
 					$out,
 					array_map(
@@ -197,8 +198,8 @@ class History {
 							$job['usage_reported'] ? $job['generated_images'] : '',
 							$job['saved_images'],
 							$job['usage_reported'] ? $job['output_tokens'] : '',
-							$job['cost_per_image'] > 0 ? number_format( (float) $job['estimated_cost'], 4, '.', '' ) : '',
-							$job['cost_per_image'] > 0 ? $currency : '',
+							null !== $cost ? number_format( $cost, 4, '.', '' ) : '',
+							null !== $cost ? $currency : '',
 							round( (int) $job['duration_ms'] / 1000, 1 ),
 							implode( ' ', array_map( static fn( $r ) => (string) $r['attachment_id'], $rows ) ),
 							implode( ' ', array_map( static fn( $r ) => (string) $r['review_status'], $rows ) ),

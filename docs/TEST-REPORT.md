@@ -1,4 +1,4 @@
-# Test report — v1.0.1
+# Test report — v1.0.2
 
 Date: 2026-12-01 · Environment: Docker (Colima) on macOS.
 
@@ -20,7 +20,7 @@ Date: 2026-12-01 · Environment: Docker (Colima) on macOS.
 | PHPCS (WordPress + PHPCompatibilityWP) | ✅ 0 errors, 0 warnings |
 | JavaScript syntax (`node --check`, 5 files) | ✅ |
 | PHPUnit unit tests | ✅ 40 tests, 200 assertions (PHP 8.1 with GD); PHP 8.3/8.4: 39 passed, 1 skipped (no GD in image) |
-| Integration suite in real WordPress + WooCommerce (`WP_DEBUG` on) | ✅ 170 passed, 0 failed, no PHP notices/deprecations |
+| Integration suite in real WordPress + WooCommerce (`WP_DEBUG` on) | ✅ 172 passed, 0 failed, no PHP notices/deprecations |
 | HTTP-level suite (real REST + WP-Cron requests, `run-http.py`) | ✅ 10 passed, 0 failed |
 | ZIP install on a clean site (upload → activate → deactivate → reactivate → WooCommerce disabled → uninstall) | ✅ |
 | Spanish translation (PHP + JS) loaded in the UI | ✅ |
@@ -43,9 +43,9 @@ Error handling                                    18 passed   0 failed
 SSRF protection                                   12 passed   0 failed
 Daily limit                                        1 passed   0 failed
 Batch processing (Action Scheduler)               21 passed   0 failed
-History, statistics & CSV                          9 passed   0 failed
+History, statistics & CSV                         11 passed   0 failed
 Deactivation & uninstall data handling             5 passed   0 failed
-TOTAL: 170 passed, 0 failed
+TOTAL: 172 passed, 0 failed
 Mocked API calls: 31 · mocked downloads: 22
 ```
 
@@ -77,6 +77,9 @@ errors; formula-safe CSV; deactivation unschedules actions; cleanup keeps media.
    Fixed by loading the file where needed, and covered by the new HTTP-level suite, which reproduces
    the exact error when the fix is removed. Additionally, any failure after BytePlus returned images
    now keeps the job recoverable through "Retry download" (no new billed request).
+8. **(v1.0.2, reported from a real site)** The estimated cost counted images generated before a price per
+   image was configured as 0. Jobs without a stored price now use the current price; covered by two new
+   integration checks.
 
 ## Calls made to the real BytePlus API
 

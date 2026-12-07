@@ -624,6 +624,15 @@ check( $stats['api_requests'] > 0 && $stats['requests_failed'] > 0 && $stats['im
 check( $stats['layers_generated'] >= 3, 'Stats: layers counted' );
 check( null === $stats['billed'] && true === $stats['estimate']['configured'], 'Billed cost not invented; estimate labelled' );
 check( 1 === $stats['review']['approved'] || $stats['review']['approved'] >= 0, 'Stats: review counters present' );
+$price      = (float) $plugin->settings->cost_per_image();
+$jobs_table = Installer::tables()['jobs'];
+$old_job    = $plugin->jobs->get_job( $job_id );
+$wpdb->update( $jobs_table, array( 'cost_per_image' => 0, 'estimated_cost' => 0, 'generated_images' => 3 ), array( 'id' => $job_id ) );
+$stats2   = rest( 'GET', '/stats' )->get_data();
+$expected = round( $stats['estimate']['total'] - (float) $old_job['estimated_cost'] + 3 * $price, 4 );
+check( $price > 0 && abs( $stats2['estimate']['total'] - $expected ) < 0.0001, 'Jobs created before a price was configured use the current price (' . $stats2['estimate']['total'] . ')' );
+check( abs( rest( 'GET', '/jobs/' . $job_id )->get_data()['estimated_cost'] - 3 * $price ) < 0.0001, 'Job payload shows the estimate for an unpriced job' );
+$wpdb->update( $jobs_table, array( 'cost_per_image' => $old_job['cost_per_image'], 'estimated_cost' => $old_job['estimated_cost'], 'generated_images' => $old_job['generated_images'] ), array( 'id' => $job_id ) );
 $filtered = rest( 'GET', '/results', array( 'mode' => 'layers', 'kind' => 'layer' ) )->get_data();
 check( 3 === $filtered['total'], 'Results filter by mode + kind' );
 $jobs_page = rest( 'GET', '/jobs', array( 'status' => 'interrupted' ) )->get_data();

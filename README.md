@@ -55,7 +55,7 @@ No Node.js, Composer, Docker, Python or external services are needed in producti
 
 ## Installation from ZIP
 
-1. Download `seedream-studio-for-woocommerce-1.0.1.zip`.
+1. Download `seedream-studio-for-woocommerce-1.0.2.zip`.
 2. In WordPress go to **Plugins → Add New → Upload Plugin**, choose the ZIP and click **Install Now**.
 3. Click **Activate**. If WooCommerce is not active you will see a notice; the plugin stays idle until WooCommerce is activated.
 4. A new **Seedream Studio** menu appears in the admin sidebar with *Creative Studio*, *Batch Processing*, *History* and *Settings*.

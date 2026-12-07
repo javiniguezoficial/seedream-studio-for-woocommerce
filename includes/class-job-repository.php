@@ -336,6 +336,7 @@ class Job_Repository {
 					COALESCE( SUM( total_tokens ), 0 ) AS total_tokens,
 					COALESCE( SUM( CASE WHEN usage_reported = 1 THEN 1 ELSE 0 END ), 0 ) AS usage_reports,
 					COALESCE( SUM( estimated_cost ), 0 ) AS estimated_cost,
+					COALESCE( SUM( CASE WHEN cost_per_image <= 0 THEN generated_images ELSE 0 END ), 0 ) AS unpriced_images,
 					COALESCE( SUM( duration_ms ), 0 ) AS duration_ms
 				FROM {$this->t['jobs']} WHERE {$where}",
 				$args

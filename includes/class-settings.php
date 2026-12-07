@@ -159,6 +159,21 @@ final class Settings {
 	}
 
 	/**
+	 * Estimated cost of a job. Jobs keep the price that was configured when they were created;
+	 * jobs created before any price was configured use the current price.
+	 *
+	 * @param array<string,mixed> $job Job row.
+	 * @return float|null Null when no price applies.
+	 */
+	public function estimated_job_cost( array $job ): ?float {
+		if ( (float) ( $job['cost_per_image'] ?? 0 ) > 0 ) {
+			return (float) $job['estimated_cost'];
+		}
+		$price = $this->cost_per_image();
+		return null === $price ? null : round( (int) ( $job['generated_images'] ?? 0 ) * $price, 4 );
+	}
+
+	/**
 	 * Sanitizes the full settings array (also handles the API key fields).
 	 *
 	 * @param mixed $input Raw input.

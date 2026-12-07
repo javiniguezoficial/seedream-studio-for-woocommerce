@@ -4,6 +4,11 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-07
+
+### Fixed
+- The estimated cost in History counted images generated before a price per image was configured as 0. Jobs without a stored price now use the current price (statistics, task log and CSV); jobs with a stored price keep it.
+
 ## [1.0.1] - 2026-12-01
 
 ### Fixed
