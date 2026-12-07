@@ -81,6 +81,11 @@ Documentación oficial:
 - [Lista de modelos](https://docs.byteplus.com/en/docs/modelark/model-list)
 - [Anuncios de modelos](https://docs.byteplus.com/en/docs/modelark/model-release-announcement)
 
+### Resource Package de Seedream y consultas para empresas
+
+- [Resource Package de Seedream](https://bit.ly/48hHT18): paquetes de recursos de BytePlus para la API de Seedream.
+- [Consulta empresarial y demos](https://bit.ly/4ekWw7f): contacta con BytePlus para usar Seedream 5.5 en tu empresa.
+
 ## Uso
 
 1. Abre **Seedream Studio → Estudio creativo**.
