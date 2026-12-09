@@ -75,11 +75,11 @@ Settings also include the default resolution (1K / 1.5K / 2K), output format, im
 The endpoint is fixed to the only data-plane base URL documented by BytePlus, `https://ark.ap-southeast.bytepluses.com/api/v3`. If your account cannot call models by Model ID, create an inference endpoint in ModelArk and enter its **Endpoint ID** in *Settings → Seedream model → Custom inference Endpoint ID*.
 
 Official documentation:
-- [Seedream 5.5 tutorial](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5)
-- [Image generation API](https://docs.byteplus.com/en/docs/ModelArk/image-generation-api)
-- [Image generation tutorial](https://docs.byteplus.com/en/docs/modelark/image-generation-tutorial)
-- [Model list](https://docs.byteplus.com/en/docs/modelark/model-list)
-- [Model releases](https://docs.byteplus.com/en/docs/modelark/model-release-announcement)
+- [Seedream 5.5 tutorial](https://bit.ly/4jwPVII)
+- [Image generation API](https://bit.ly/4l0B4J4)
+- [Image generation tutorial](https://bit.ly/4CSIogg)
+- [Model list](https://bit.ly/4jv3R7e)
+- [Model releases](https://bit.ly/4fVSovb)
 
 ### Seedream Resource Package and enterprise inquiries
 

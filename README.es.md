@@ -75,11 +75,11 @@ La configuración incluye además la resolución predeterminada (1K / 1.5K / 2K)
 El endpoint está fijado en la única URL base del plano de datos documentada por BytePlus: `https://ark.ap-southeast.bytepluses.com/api/v3`. Si tu cuenta no puede llamar a los modelos por su ID, crea un endpoint de inferencia en ModelArk e introduce su **Endpoint ID** en *Configuración → Modelo de Seedream → ID de endpoint de inferencia personalizado*.
 
 Documentación oficial:
-- [Tutorial de Seedream 5.5](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5)
-- [API de generación de imágenes](https://docs.byteplus.com/en/docs/ModelArk/image-generation-api)
-- [Tutorial de generación de imágenes](https://docs.byteplus.com/en/docs/modelark/image-generation-tutorial)
-- [Lista de modelos](https://docs.byteplus.com/en/docs/modelark/model-list)
-- [Anuncios de modelos](https://docs.byteplus.com/en/docs/modelark/model-release-announcement)
+- [Tutorial de Seedream 5.5](https://bit.ly/4jwPVII)
+- [API de generación de imágenes](https://bit.ly/4l0B4J4)
+- [Tutorial de generación de imágenes](https://bit.ly/4CSIogg)
+- [Lista de modelos](https://bit.ly/4jv3R7e)
+- [Anuncios de modelos](https://bit.ly/4fVSovb)
 
 ### Resource Package de Seedream y consultas para empresas
 
